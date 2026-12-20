@@ -1,11 +1,11 @@
 {
   "name": "Fancode Live Matches Data in Json",
-  "last update time": "06:10:39 PM 20-12-2026",
-  "updatedAt": "2026-12-20T12:40:39.199Z",
+  "last update time": "06:20:39 PM 20-12-2026",
+  "updatedAt": "2026-12-20T12:50:39.307Z",
   "source": "https://www.fancode.com/live-now/all-sports",
   "stream_status": "account",
-  "live_matches": 7,
-  "linked_matches": 7,
+  "live_matches": 8,
+  "linked_matches": 8,
   "matches": [
     {
       "match_id": "4251128",
@@ -169,6 +169,35 @@
       "language": "ENGLISH",
       "streams": {
         "primary": "https://in-mc-vod.fancode.com/mumbai/4250786_english_hls_383bb03c1682187_1ta-di_h264/index.m3u8",
+        "fancode_cdn": "",
+        "fancode_bd_cdn": "",
+        "fancode_np_cdn": "",
+        "fancode_lk_cdn": "",
+        "backup": {}
+      },
+      "auto_streams": {},
+      "headers": {
+        "User-Agent": "ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1",
+        "Referer": "https://fancode.com/"
+      }
+    },
+    {
+      "match_id": "4251621",
+      "status": "LIVE",
+      "title": "Albacete vs RCD Mallorca",
+      "category": "Football",
+      "tournament": "LALIGA Hypermotion 2026-27",
+      "team_1": "Albacete",
+      "team_2": "RCD Mallorca",
+      "match_name": "LALIGA Hypermotion 2026-27",
+      "event_name": "LALIGA Hypermotion 2026-27",
+      "startTime": "",
+      "image": "https://images.fancode.com/aig/match/v1797164445600/4251621_CASACARDS_APP.png",
+      "watch_url": "https://www.fancode.com/albacete-vs-rcd-mallorca/tour/laliga-hypermotion-2026-27-19789484/matches/albacete-vs-rcd-mallorca-4251621/live-match-info",
+      "access": "PAID",
+      "language": "ENGLISH",
+      "streams": {
+        "primary": "https://in-mc-vod.fancode.com/mumbai/4251621_english_hls_9193b9e37613039_7ta-di_h264/index.m3u8",
         "fancode_cdn": "",
         "fancode_bd_cdn": "",
         "fancode_np_cdn": "",
