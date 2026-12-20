@@ -1,10 +1,10 @@
 {
   "name": "Fancode Live Matches Data in Json",
-  "last update time": "10:40:41 PM 20-12-2026",
-  "updatedAt": "2026-12-20T17:10:41.521Z",
+  "last update time": "10:50:39 PM 20-12-2026",
+  "updatedAt": "2026-12-20T17:20:39.663Z",
   "source": "https://www.fancode.com/live-now/all-sports",
   "stream_status": "account",
-  "live_matches": 6,
+  "live_matches": 7,
   "linked_matches": 2,
   "matches": [
     {
@@ -136,6 +136,35 @@
       "startTime": "",
       "image": "https://www.fancode.com/skillup-uploads/cms-media/4247736_53004_ALA_ELC_FC-Web.png",
       "watch_url": "https://www.fancode.com/deportivo-alaves-vs-elche-cf/tour/laliga-2026-27-19782952/matches/deportivo-alaves-vs-elche-cf-4247736/live-match-info",
+      "access": "PAID",
+      "language": "",
+      "streams": {
+        "primary": "",
+        "fancode_cdn": "",
+        "fancode_bd_cdn": "",
+        "fancode_np_cdn": "",
+        "fancode_lk_cdn": "",
+        "backup": {}
+      },
+      "auto_streams": {},
+      "headers": {
+        "User-Agent": "ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1",
+        "Referer": "https://fancode.com/"
+      }
+    },
+    {
+      "match_id": "4251624",
+      "status": "LIVE",
+      "title": "Sporting de Gijón vs Leganes",
+      "category": "Football",
+      "tournament": "LALIGA Hypermotion 2026-27",
+      "team_1": "Sporting de Gijón",
+      "team_2": "Leganes",
+      "match_name": "LALIGA Hypermotion 2026-27",
+      "event_name": "LALIGA Hypermotion 2026-27",
+      "startTime": "",
+      "image": "https://images.fancode.com/aig/match/v1797164445601/4251624_CASACARDS_APP.png",
+      "watch_url": "https://www.fancode.com/sporting-de-gijon-vs-leganes/tour/laliga-hypermotion-2026-27-19789484/matches/sporting-de-gijon-vs-leganes-4251624/live-match-info",
       "access": "PAID",
       "language": "",
       "streams": {
