@@ -1,11 +1,11 @@
 {
   "name": "Fancode Live Matches Data in Json",
-  "last update time": "04:00:39 PM 20-12-2026",
-  "updatedAt": "2026-12-20T10:30:39.061Z",
+  "last update time": "04:10:39 PM 20-12-2026",
+  "updatedAt": "2026-12-20T10:40:39.262Z",
   "source": "https://www.fancode.com/live-now/all-sports",
   "stream_status": "account",
-  "live_matches": 7,
-  "linked_matches": 7,
+  "live_matches": 6,
+  "linked_matches": 6,
   "matches": [
     {
       "match_id": "4251128",
@@ -111,35 +111,6 @@
       "language": "ENGLISH",
       "streams": {
         "primary": "https://in-mc-vod.fancode.com/mumbai/4251198_english_hls_c93ffe8fed67254_1ta-di_h264/index.m3u8",
-        "fancode_cdn": "",
-        "fancode_bd_cdn": "",
-        "fancode_np_cdn": "",
-        "fancode_lk_cdn": "",
-        "backup": {}
-      },
-      "auto_streams": {},
-      "headers": {
-        "User-Agent": "ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1",
-        "Referer": "https://fancode.com/"
-      }
-    },
-    {
-      "match_id": "4251199",
-      "status": "LIVE",
-      "title": "Italy vs Jersey",
-      "category": "Cricket",
-      "tournament": "ICC Cricket World Cup Qualifiers Playoff, 2026",
-      "team_1": "Italy",
-      "team_2": "Jersey",
-      "match_name": "Match 26",
-      "event_name": "ICC Cricket World Cup Qualifiers Playoff, 2026",
-      "startTime": "",
-      "image": "https://www.fancode.com/skillup-uploads/cms-media/4251199_53172_ITA_JSY_FC-Web.png",
-      "watch_url": "https://www.fancode.com/italy-vs-jersey/tour/icc-cricket-world-cup-qualifiers-playoff-2026-20056915/matches/italy-vs-jersey-4251199/live-match-info",
-      "access": "PAID",
-      "language": "ENGLISH",
-      "streams": {
-        "primary": "https://in-mc-vod.fancode.com/mumbai/4251199_english_hls_0d94b9408a11515_1ta-di_h264/index.m3u8",
         "fancode_cdn": "",
         "fancode_bd_cdn": "",
         "fancode_np_cdn": "",
