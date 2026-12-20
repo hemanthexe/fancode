@@ -1,41 +1,12 @@
 {
   "name": "Fancode Live Matches Data in Json",
-  "last update time": "09:50:39 PM 20-12-2026",
-  "updatedAt": "2026-12-20T16:20:39.465Z",
+  "last update time": "10:00:39 PM 20-12-2026",
+  "updatedAt": "2026-12-20T16:30:39.106Z",
   "source": "https://www.fancode.com/live-now/all-sports",
   "stream_status": "account",
-  "live_matches": 10,
-  "linked_matches": 9,
+  "live_matches": 8,
+  "linked_matches": 7,
   "matches": [
-    {
-      "match_id": "4251656",
-      "status": "LIVE",
-      "title": "Jwala Kings vs Har Ki Pauri Knight",
-      "category": "Cricket",
-      "tournament": "Haridwar T20 League 2026",
-      "team_1": "Jwala Kings",
-      "team_2": "Har Ki Pauri Knight",
-      "match_name": "Match 13",
-      "event_name": "Haridwar T20 League 2026",
-      "startTime": "",
-      "image": "https://www.fancode.com/skillup-uploads/cms-media/4251656_53191_JWK_HKP_FC-Web.png",
-      "watch_url": "https://www.fancode.com/jwala-kings-vs-har-ki-pauri-knight/tour/haridwar-t20-league-2026-20105460/matches/jwala-kings-vs-har-ki-pauri-knight-4251656/live-match-info",
-      "access": "PAID",
-      "language": "ENGLISH",
-      "streams": {
-        "primary": "https://in-mc-vod.fancode.com/mumbai/4251656_english_hls_1d5d62472114700_1ta-di_h264/index.m3u8",
-        "fancode_cdn": "",
-        "fancode_bd_cdn": "",
-        "fancode_np_cdn": "",
-        "fancode_lk_cdn": "",
-        "backup": {}
-      },
-      "auto_streams": {},
-      "headers": {
-        "User-Agent": "ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1",
-        "Referer": "https://fancode.com/"
-      }
-    },
     {
       "match_id": "4251082",
       "status": "LIVE",
@@ -140,35 +111,6 @@
       "language": "",
       "streams": {
         "primary": "",
-        "fancode_cdn": "",
-        "fancode_bd_cdn": "",
-        "fancode_np_cdn": "",
-        "fancode_lk_cdn": "",
-        "backup": {}
-      },
-      "auto_streams": {},
-      "headers": {
-        "User-Agent": "ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1",
-        "Referer": "https://fancode.com/"
-      }
-    },
-    {
-      "match_id": "4251364",
-      "status": "LIVE",
-      "title": "Germany vs Belgium",
-      "category": "Hockey",
-      "tournament": "FIH Pro League Men's Season 8 2026",
-      "team_1": "Germany",
-      "team_2": "Belgium",
-      "match_name": "Match 15",
-      "event_name": "FIH Pro League Men's Season 8 2026",
-      "startTime": "",
-      "image": "https://www.fancode.com/skillup-uploads/cms-media/FIH_PRO_league_Men_2026_FC-WEB.jpg",
-      "watch_url": "https://www.fancode.com/germany-vs-belgium/tour/fih-pro-league-mens-season-8-2026-20085005/matches/germany-vs-belgium-4251364/live-match-info",
-      "access": "PAID",
-      "language": "ENGLISH",
-      "streams": {
-        "primary": "https://in-mc-vod.fancode.com/mumbai/4251364_english_hls_20de3a0d2d3020_2ta-di_h264/index.m3u8",
         "fancode_cdn": "",
         "fancode_bd_cdn": "",
         "fancode_np_cdn": "",
