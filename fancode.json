@@ -1,10 +1,10 @@
 {
   "name": "Fancode Live Matches Data in Json",
-  "last update time": "03:20:41 AM 21-12-2026",
-  "updatedAt": "2026-12-20T21:50:41.471Z",
+  "last update time": "03:30:39 AM 21-12-2026",
+  "updatedAt": "2026-12-20T22:00:39.171Z",
   "source": "https://www.fancode.com/live-now/all-sports",
   "stream_status": "unavailable",
-  "live_matches": 3,
+  "live_matches": 2,
   "linked_matches": 0,
   "matches": [
     {
@@ -20,35 +20,6 @@
       "startTime": "",
       "image": "https://www.fancode.com/skillup-uploads/cms-media/WI-vs-PAK_odi_fc-web.png",
       "watch_url": "https://www.fancode.com/west-indies-women-vs-pakistan-women/tour/pakistan-women-tour-of-west-indies-2026-20063526/matches/west-indies-women-vs-pakistan-women-4251265/live-match-info",
-      "access": "PAID",
-      "language": "",
-      "streams": {
-        "primary": "",
-        "fancode_cdn": "",
-        "fancode_bd_cdn": "",
-        "fancode_np_cdn": "",
-        "fancode_lk_cdn": "",
-        "backup": {}
-      },
-      "auto_streams": {},
-      "headers": {
-        "User-Agent": "ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1",
-        "Referer": "https://fancode.com/"
-      }
-    },
-    {
-      "match_id": "4247732",
-      "status": "LIVE",
-      "title": "Deportivo de La Coruna vs Real Madrid",
-      "category": "Football",
-      "tournament": "LALIGA 2026-27",
-      "team_1": "Deportivo de La Coruna",
-      "team_2": "Real Madrid",
-      "match_name": "Match 165",
-      "event_name": "LALIGA 2026-27",
-      "startTime": "",
-      "image": "https://www.fancode.com/skillup-uploads/cms-media/4247732_53004_COR_RM_FC-Web.png",
-      "watch_url": "https://www.fancode.com/deportivo-de-la-coruna-vs-real-madrid/tour/laliga-2026-27-19782952/matches/deportivo-de-la-coruna-vs-real-madrid-4247732/live-match-info",
       "access": "PAID",
       "language": "",
       "streams": {
