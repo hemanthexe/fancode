@@ -1,11 +1,11 @@
 {
   "name": "Fancode Live Matches Data in Json",
-  "last update time": "03:40:39 PM 20-12-2026",
-  "updatedAt": "2026-12-20T10:10:39.050Z",
+  "last update time": "03:50:39 PM 20-12-2026",
+  "updatedAt": "2026-12-20T10:20:39.320Z",
   "source": "https://www.fancode.com/live-now/all-sports",
   "stream_status": "account",
-  "live_matches": 8,
-  "linked_matches": 8,
+  "live_matches": 7,
+  "linked_matches": 7,
   "matches": [
     {
       "match_id": "4251128",
@@ -153,35 +153,6 @@
       }
     },
     {
-      "match_id": "4251682",
-      "status": "LIVE",
-      "title": "Philippines vs Singapore",
-      "category": "Cricket",
-      "tournament": "Thailand T20I Invitational 2026",
-      "team_1": "Philippines",
-      "team_2": "Singapore",
-      "match_name": "Match 6",
-      "event_name": "Thailand T20I Invitational 2026",
-      "startTime": "",
-      "image": "https://www.fancode.com/skillup-uploads/cms-media/Thailand-T20I-Invitational-web.png",
-      "watch_url": "https://www.fancode.com/philippines-vs-singapore/tour/thailand-t20i-invitational-2026-20106615/matches/philippines-vs-singapore-4251682/live-match-info",
-      "access": "PAID",
-      "language": "ENGLISH",
-      "streams": {
-        "primary": "https://in-mc-vod.fancode.com/mumbai/4251682_english_hls_46be319a9286986_1ta-di_h264/index.m3u8",
-        "fancode_cdn": "",
-        "fancode_bd_cdn": "",
-        "fancode_np_cdn": "",
-        "fancode_lk_cdn": "",
-        "backup": {}
-      },
-      "auto_streams": {},
-      "headers": {
-        "User-Agent": "ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1",
-        "Referer": "https://fancode.com/"
-      }
-    },
-    {
       "match_id": "4251655",
       "status": "LIVE",
       "title": "Vedanta Royal vs Bhagwanpur Heroes",
@@ -211,22 +182,22 @@
       }
     },
     {
-      "match_id": "4249878",
+      "match_id": "4251113",
       "status": "LIVE",
-      "title": "Adelaide United vs Newcastle Jets",
-      "category": "Football",
-      "tournament": "A-League 2026-27",
-      "team_1": "Adelaide United",
-      "team_2": "Newcastle Jets",
-      "match_name": "Match 45",
-      "event_name": "A-League 2026-27",
+      "title": "Royal Oman Stallions vs Majees Titans",
+      "category": "Cricket",
+      "tournament": "Oman D20 2026",
+      "team_1": "Royal Oman Stallions",
+      "team_2": "Majees Titans",
+      "match_name": "Match 29",
+      "event_name": "Oman D20 2026",
       "startTime": "",
-      "image": "https://www.fancode.com/skillup-uploads/cms-media/4249878_53101_ADL_NJ_fc-Web_1792223293201.jpg",
-      "watch_url": "https://www.fancode.com/adelaide-united-vs-newcastle-jets/tour/a-league-2026-27-19903093/matches/adelaide-united-vs-newcastle-jets-4249878/live-match-info",
+      "image": "https://www.fancode.com/skillup-uploads/cms-media/4251091_53163_ROS_MAT_fc-web.jpg",
+      "watch_url": "https://www.fancode.com/royal-oman-stallions-vs-majees-titans/tour/oman-d20-2026-20043121/matches/royal-oman-stallions-vs-majees-titans-4251113/live-match-info",
       "access": "PAID",
       "language": "ENGLISH",
       "streams": {
-        "primary": "https://in-mc-vod.fancode.com/mumbai/4249878_english_hls_bcb477954012877_1ta-di_h264/index.m3u8",
+        "primary": "https://in-mc-vod.fancode.com/mumbai/4251113_english_hls_8d3ab7325151841_1ta-di_h264/index.m3u8",
         "fancode_cdn": "",
         "fancode_bd_cdn": "",
         "fancode_np_cdn": "",
