@@ -1,11 +1,11 @@
 {
   "name": "Fancode Live Matches Data in Json",
-  "last update time": "01:10:41 AM 21-12-2026",
-  "updatedAt": "2026-12-20T19:40:41.914Z",
+  "last update time": "01:20:39 AM 21-12-2026",
+  "updatedAt": "2026-12-20T19:50:39.581Z",
   "source": "https://www.fancode.com/live-now/all-sports",
-  "stream_status": "account",
+  "stream_status": "unavailable",
   "live_matches": 5,
-  "linked_matches": 1,
+  "linked_matches": 0,
   "matches": [
     {
       "match_id": "4251265",
@@ -24,35 +24,6 @@
       "language": "",
       "streams": {
         "primary": "",
-        "fancode_cdn": "",
-        "fancode_bd_cdn": "",
-        "fancode_np_cdn": "",
-        "fancode_lk_cdn": "",
-        "backup": {}
-      },
-      "auto_streams": {},
-      "headers": {
-        "User-Agent": "ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1",
-        "Referer": "https://fancode.com/"
-      }
-    },
-    {
-      "match_id": "4251082",
-      "status": "LIVE",
-      "title": "Abu Dhabi Knight Riders vs Gulf Giants",
-      "category": "Cricket",
-      "tournament": "DP World ILT20 2026",
-      "team_1": "Abu Dhabi Knight Riders",
-      "team_2": "Gulf Giants",
-      "match_name": "Final",
-      "event_name": "DP World ILT20 2026",
-      "startTime": "",
-      "image": "https://www.fancode.com/skillup-uploads/cms-media/Final_Web.jpg",
-      "watch_url": "https://www.fancode.com/abu-dhabi-knight-riders-vs-gulf-giants/tour/dp-world-ilt20-2026-20041560/matches/abu-dhabi-knight-riders-vs-gulf-giants-4251082/live-match-info",
-      "access": "PAID",
-      "language": "ENGLISH",
-      "streams": {
-        "primary": "https://in-mc-vod.fancode.com/mumbai/4251082_english_hls_fa11d404c820516_1ta-di_h264/index.m3u8",
         "fancode_cdn": "",
         "fancode_bd_cdn": "",
         "fancode_np_cdn": "",
@@ -124,6 +95,35 @@
       }
     },
     {
+      "match_id": "4251623",
+      "status": "LIVE",
+      "title": "Castellón vs Granada",
+      "category": "Football",
+      "tournament": "LALIGA Hypermotion 2026-27",
+      "team_1": "Castellón",
+      "team_2": "Granada",
+      "match_name": "LALIGA Hypermotion 2026-27",
+      "event_name": "LALIGA Hypermotion 2026-27",
+      "startTime": "",
+      "image": "https://images.fancode.com/aig/match/v1797164445600/4251623_CASACARDS_APP.png",
+      "watch_url": "https://www.fancode.com/castellon-vs-granada/tour/laliga-hypermotion-2026-27-19789484/matches/castellon-vs-granada-4251623/live-match-info",
+      "access": "PAID",
+      "language": "",
+      "streams": {
+        "primary": "",
+        "fancode_cdn": "",
+        "fancode_bd_cdn": "",
+        "fancode_np_cdn": "",
+        "fancode_lk_cdn": "",
+        "backup": {}
+      },
+      "auto_streams": {},
+      "headers": {
+        "User-Agent": "ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1",
+        "Referer": "https://fancode.com/"
+      }
+    },
+    {
       "match_id": "4250622",
       "status": "LIVE",
       "title": "NY vs ATL vs Palm Beach Gardens, FL",
@@ -134,7 +134,7 @@
       "match_name": "NY vs ATL",
       "event_name": "WTGL 2026",
       "startTime": "",
-      "image": "https://www.fancode.com/skillup-uploads/cms-media/FC_Sports_Default_Golf-old.jpg",
+      "image": "https://www.fancode.com/skillup-uploads/cms-media/9_web.png",
       "watch_url": "https://www.fancode.com/ny-vs-atl/tour/wtgl-2026-20000865/matches/ny-vs-atl-4250622/live-match-info",
       "access": "PAID",
       "language": "",
