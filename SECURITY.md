@@ -1,101 +1,99 @@
-# Security Policy
+<div align="center">
 
-## 1. Purpose and Scope
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:0969da,100:8250df&height=200&section=header&text=Security%20Policy&fontSize=54&fontColor=ffffff&fontAlignY=38&desc=FanCode%20Live%20Events%20Feed&descSize=18&descAlignY=58" alt="Security Policy" width="100%">
 
-This policy describes how security matters are handled for this repository
-and how to report a suspected vulnerability. It applies to all content
-published in this repository and to the automated processes that maintain it.
+![Supported](https://img.shields.io/badge/SUPPORTED-MAIN%20BRANCH-2ea44f?style=for-the-badge&logo=github&logoColor=white)
+![Reporting](https://img.shields.io/badge/REPORTING-PRIVATE-0969da?style=for-the-badge&logo=github&logoColor=white)
+![Acknowledge](https://img.shields.io/badge/ACKNOWLEDGE-7%20DAYS-8250df?style=for-the-badge)
+![Assess](https://img.shields.io/badge/ASSESS-30%20DAYS-bf8700?style=for-the-badge)
 
-This repository contains two machine-generated data files, `fancode.json`
-and `fancode.m3u`, which are refreshed automatically at ten-minute
-intervals. It contains no application source code, no customer or user data,
-and no credentials or secrets.
+[**Report a vulnerability**](https://github.com/hemanthexe/fancode/security/advisories/new)
+&nbsp;|&nbsp; [**Scope**](#scope) &nbsp;|&nbsp; [**Process**](#how-a-report-is-handled)
+&nbsp;|&nbsp; [**Protections**](#repository-protections)
 
-## 2. Supported Versions
+</div>
 
-Only the current state of the `main` branch is supported. Earlier revisions
-are retained for history only and do not receive security updates.
+---
 
-| Version              | Supported |
-| -------------------- | --------- |
-| `main` (latest)      | Yes       |
-| Earlier revisions    | No        |
+## Overview
 
-## 3. Reporting a Vulnerability
+<table>
+  <tr>
+    <td align="center" width="25%"><b>Content</b><br><code>fancode.json</code><br><code>fancode.m3u</code></td>
+    <td align="center" width="25%"><b>Refresh</b><br>Automated<br>every 10 minutes</td>
+    <td align="center" width="25%"><b>Supported</b><br><code>main</code><br>latest only</td>
+    <td align="center" width="25%"><b>Data held</b><br>No personal data<br>No credentials</td>
+  </tr>
+</table>
 
-Security concerns must be reported through GitHub's private vulnerability
-reporting channel:
+## Reporting a vulnerability
 
-**Security tab → Report a vulnerability**
+> [!IMPORTANT]
+> Report privately. Public issues, pull requests and discussions are disabled.
 
-Please do not disclose suspected vulnerabilities through public channels.
-Issues, pull requests and discussions are disabled for this repository.
+Use **Security tab, then Report a vulnerability**, or the link above.
 
-A complete report should include:
+<details>
+<summary><b>What a complete report includes</b></summary>
 
-- A clear description of the issue and the affected component
-- Step-by-step instructions to reproduce it
-- An assessment of the potential impact
-- Any supporting evidence, such as logs or screenshots
+- Description and affected component
+- Steps to reproduce
+- Expected impact
+- Supporting evidence (logs, screenshots)
 
-## 4. Our Commitments
+</details>
 
-Upon receipt of a valid report, we will endeavour to:
+## How a report is handled
 
-- Acknowledge receipt within 7 days
-- Provide an initial assessment within 30 days
-- Keep the reporter informed of material progress
-- Credit the reporter on request once the matter is resolved
+```mermaid
+flowchart LR
+    A([Private report]) --> B[Acknowledged<br/>within 7 days]
+    B --> C[Initial assessment<br/>within 30 days]
+    C --> D{Valid?}
+    D -- Yes --> E[Fix and verify]
+    D -- No --> F[Reporter informed]
+    E --> G[Coordinated disclosure]
+    G --> H([Credit on request])
+```
 
-Resolution times depend on severity and complexity and are not guaranteed.
+> [!NOTE]
+> Targets, not guarantees. Resolution depends on severity and complexity.
 
-## 5. Coordinated Disclosure
+## Scope
 
-We ask that reporters allow a reasonable period for investigation and
-remediation before any public disclosure. We will work with reporters in
-good faith to agree an appropriate disclosure timeline.
+| In scope | Out of scope |
+| --- | --- |
+| Secrets or tokens in the repository or history | Feed content (reflects FanCode) |
+| Unauthorised changes to published files | Third-party platforms |
+| Access-control or configuration weaknesses | Social engineering, physical attacks, DoS testing |
+| | Unproven scanner output |
 
-## 6. Safe Harbour
+## Responsible disclosure
 
-Security research conducted in good faith and in accordance with this
-policy is welcomed. We will not pursue action against researchers who:
+Please allow reasonable time for investigation and a fix before disclosing
+publicly. We will agree a timeline with you in good faith.
 
-- Make a good-faith effort to avoid privacy violations, data destruction
-  and service disruption
-- Report findings promptly and only through the channel above
-- Refrain from exploiting a vulnerability beyond what is necessary to
-  demonstrate it
+## Safe harbour
 
-## 7. In Scope
+Good-faith research that follows this policy is welcome. We will not pursue
+action against researchers who avoid privacy violations, data destruction and
+disruption, report through the channel above, and do not go beyond what is
+needed to demonstrate the issue.
 
-- Secrets, tokens or credentials exposed in this repository or its history
-- Unauthorised modification of the published data files
-- Weaknesses in the repository's access controls or configuration
+## Repository protections
 
-## 8. Out of Scope
+| Control | Status |
+| --- | --- |
+| Write access limited to owner and one automated publisher | ![In place](https://img.shields.io/badge/-IN%20PLACE-2ea44f?style=flat-square) |
+| Force-push and deletion of `main` blocked | ![In place](https://img.shields.io/badge/-IN%20PLACE-2ea44f?style=flat-square) |
+| Tag creation and modification blocked | ![In place](https://img.shields.io/badge/-IN%20PLACE-2ea44f?style=flat-square) |
+| Issues, PRs, discussions, wikis, projects, Actions disabled | ![In place](https://img.shields.io/badge/-IN%20PLACE-2ea44f?style=flat-square) |
+| Private vulnerability reporting enabled | ![In place](https://img.shields.io/badge/-IN%20PLACE-2ea44f?style=flat-square) |
 
-- The content of the feed, which reflects information published by FanCode
-- Vulnerabilities in third-party platforms or services
-- Social engineering, physical attacks and denial-of-service testing
-- Reports generated by automated scanners without a demonstrated impact
+## Credit, updates and contact
 
-## 9. Repository Protections
+Reporters are credited on request. Fixes are published to `main`. Private
+reporting is the only channel; there is no bug bounty and no PGP key. For
+urgent matters, submit a private report and mark the title urgent.
 
-The following controls are in place:
-
-- Write access is restricted to the repository owner and a single
-  automated publishing process
-- Force-pushes and deletion of the `main` branch are blocked
-- Tag creation and modification are blocked
-- Issues, pull requests, discussions, wikis, projects and GitHub Actions
-  are disabled
-- Interactions are limited to repository collaborators
-
-## 10. Contributions
-
-This repository does not accept external contributions.
-
-## 11. Policy Changes
-
-This policy may be updated at any time. The current version is the one
-published on the `main` branch.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8250df,50:0969da,100:0d1117&height=100&section=footer" alt="" width="100%">
