@@ -1,3 +1,5 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="4250960",Australia vs New Zealand
 https://in-mc-vod.fancode.com/mumbai/4250960_english_hls_f92c6d849d7171_2ta-di_h264/index.m3u8
+#EXTINF:-1 tvg-id="4251681",Philippines vs Thailand
+https://in-mc-vod.fancode.com/mumbai/4251681_english_hls_0f2d763a9865138_1ta-di_h264/index.m3u8
