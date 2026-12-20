@@ -1,10 +1,10 @@
 {
   "name": "Fancode Live Matches Data in Json",
-  "last update time": "04:00:40 AM 21-12-2026",
-  "updatedAt": "2026-12-20T22:30:40.775Z",
+  "last update time": "04:10:39 AM 21-12-2026",
+  "updatedAt": "2026-12-20T22:40:39.079Z",
   "source": "https://www.fancode.com/live-now/all-sports",
   "stream_status": "unavailable",
-  "live_matches": 2,
+  "live_matches": 1,
   "linked_matches": 0,
   "matches": [
     {
@@ -20,35 +20,6 @@
       "startTime": "",
       "image": "https://www.fancode.com/skillup-uploads/cms-media/WI-vs-PAK_odi_fc-web.png",
       "watch_url": "https://www.fancode.com/west-indies-women-vs-pakistan-women/tour/pakistan-women-tour-of-west-indies-2026-20063526/matches/west-indies-women-vs-pakistan-women-4251265/live-match-info",
-      "access": "PAID",
-      "language": "",
-      "streams": {
-        "primary": "",
-        "fancode_cdn": "",
-        "fancode_bd_cdn": "",
-        "fancode_np_cdn": "",
-        "fancode_lk_cdn": "",
-        "backup": {}
-      },
-      "auto_streams": {},
-      "headers": {
-        "User-Agent": "ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1",
-        "Referer": "https://fancode.com/"
-      }
-    },
-    {
-      "match_id": "4251623",
-      "status": "LIVE",
-      "title": "Castellón vs Granada",
-      "category": "Football",
-      "tournament": "LALIGA Hypermotion 2026-27",
-      "team_1": "Castellón",
-      "team_2": "Granada",
-      "match_name": "LALIGA Hypermotion 2026-27",
-      "event_name": "LALIGA Hypermotion 2026-27",
-      "startTime": "",
-      "image": "https://images.fancode.com/aig/match/v1797164445600/4251623_CASACARDS_APP.png",
-      "watch_url": "https://www.fancode.com/castellon-vs-granada/tour/laliga-hypermotion-2026-27-19789484/matches/castellon-vs-granada-4251623/live-match-info",
       "access": "PAID",
       "language": "",
       "streams": {
