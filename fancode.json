@@ -1,11 +1,11 @@
 {
   "name": "Fancode Live Matches Data in Json",
-  "last update time": "11:40:38 AM 20-12-2026",
-  "updatedAt": "2026-12-20T06:10:38.935Z",
+  "last update time": "11:50:39 AM 20-12-2026",
+  "updatedAt": "2026-12-20T06:20:39.452Z",
   "source": "https://www.fancode.com/live-now/all-sports",
   "stream_status": "account",
-  "live_matches": 5,
-  "linked_matches": 5,
+  "live_matches": 6,
+  "linked_matches": 6,
   "matches": [
     {
       "match_id": "4250960",
@@ -140,6 +140,35 @@
       "language": "ENGLISH",
       "streams": {
         "primary": "https://in-mc-vod.fancode.com/mumbai/4251112_english_hls_5722b3e42f11888_1ta-di_h264/index.m3u8",
+        "fancode_cdn": "",
+        "fancode_bd_cdn": "",
+        "fancode_np_cdn": "",
+        "fancode_lk_cdn": "",
+        "backup": {}
+      },
+      "auto_streams": {},
+      "headers": {
+        "User-Agent": "ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1",
+        "Referer": "https://fancode.com/"
+      }
+    },
+    {
+      "match_id": "4251682",
+      "status": "LIVE",
+      "title": "Philippines vs Singapore",
+      "category": "Cricket",
+      "tournament": "Thailand T20I Invitational 2026",
+      "team_1": "Philippines",
+      "team_2": "Singapore",
+      "match_name": "Match 6",
+      "event_name": "Thailand T20I Invitational 2026",
+      "startTime": "",
+      "image": "https://www.fancode.com/skillup-uploads/cms-media/Thailand-T20I-Invitational-web.png",
+      "watch_url": "https://www.fancode.com/philippines-vs-singapore/tour/thailand-t20i-invitational-2026-20106615/matches/philippines-vs-singapore-4251682/live-match-info",
+      "access": "PAID",
+      "language": "ENGLISH",
+      "streams": {
+        "primary": "https://in-mc-vod.fancode.com/mumbai/4251682_english_hls_46be319a9286986_1ta-di_h264/index.m3u8",
         "fancode_cdn": "",
         "fancode_bd_cdn": "",
         "fancode_np_cdn": "",
