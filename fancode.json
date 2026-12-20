@@ -1,11 +1,11 @@
 {
   "name": "Fancode Live Matches Data in Json",
-  "last update time": "06:50:39 PM 20-12-2026",
-  "updatedAt": "2026-12-20T13:20:39.282Z",
+  "last update time": "07:00:39 PM 20-12-2026",
+  "updatedAt": "2026-12-20T13:30:39.456Z",
   "source": "https://www.fancode.com/live-now/all-sports",
   "stream_status": "account",
-  "live_matches": 8,
-  "linked_matches": 8,
+  "live_matches": 9,
+  "linked_matches": 9,
   "matches": [
     {
       "match_id": "4251128",
@@ -82,6 +82,35 @@
       "language": "ENGLISH",
       "streams": {
         "primary": "https://in-mc-vod.fancode.com/mumbai/4251656_english_hls_1d5d62472114700_1ta-di_h264/index.m3u8",
+        "fancode_cdn": "",
+        "fancode_bd_cdn": "",
+        "fancode_np_cdn": "",
+        "fancode_lk_cdn": "",
+        "backup": {}
+      },
+      "auto_streams": {},
+      "headers": {
+        "User-Agent": "ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1",
+        "Referer": "https://fancode.com/"
+      }
+    },
+    {
+      "match_id": "4251082",
+      "status": "LIVE",
+      "title": "Abu Dhabi Knight Riders vs Gulf Giants",
+      "category": "Cricket",
+      "tournament": "DP World ILT20 2026",
+      "team_1": "Abu Dhabi Knight Riders",
+      "team_2": "Gulf Giants",
+      "match_name": "Final",
+      "event_name": "DP World ILT20 2026",
+      "startTime": "",
+      "image": "https://www.fancode.com/skillup-uploads/cms-media/Final_Web.jpg",
+      "watch_url": "https://www.fancode.com/abu-dhabi-knight-riders-vs-gulf-giants/tour/dp-world-ilt20-2026-20041560/matches/abu-dhabi-knight-riders-vs-gulf-giants-4251082/live-match-info",
+      "access": "PAID",
+      "language": "ENGLISH",
+      "streams": {
+        "primary": "https://in-mc-vod.fancode.com/mumbai/4251082_english_hls_fa11d404c820516_1ta-di_h264/index.m3u8",
         "fancode_cdn": "",
         "fancode_bd_cdn": "",
         "fancode_np_cdn": "",
