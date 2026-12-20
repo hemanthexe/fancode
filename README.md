@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.webp" alt="FanCode" width="100%" />
+<img src="assets/banner.svg" alt="FanCode" width="220" />
 
 # FanCode Event Tracker
 
