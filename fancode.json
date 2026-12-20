@@ -1,11 +1,11 @@
 {
   "name": "Fancode Live Matches Data in Json",
-  "last update time": "07:30:39 PM 20-12-2026",
-  "updatedAt": "2026-12-20T14:00:39.085Z",
+  "last update time": "07:40:39 PM 20-12-2026",
+  "updatedAt": "2026-12-20T14:10:39.000Z",
   "source": "https://www.fancode.com/live-now/all-sports",
   "stream_status": "account",
-  "live_matches": 11,
-  "linked_matches": 11,
+  "live_matches": 10,
+  "linked_matches": 10,
   "matches": [
     {
       "match_id": "4251128",
@@ -24,35 +24,6 @@
       "language": "ENGLISH",
       "streams": {
         "primary": "https://in-mc-vod.fancode.com/mumbai/4251128_english_hls_8c2b8e42e652929_1ta-di_h264/index.m3u8",
-        "fancode_cdn": "",
-        "fancode_bd_cdn": "",
-        "fancode_np_cdn": "",
-        "fancode_lk_cdn": "",
-        "backup": {}
-      },
-      "auto_streams": {},
-      "headers": {
-        "User-Agent": "ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1",
-        "Referer": "https://fancode.com/"
-      }
-    },
-    {
-      "match_id": "4251113",
-      "status": "LIVE",
-      "title": "Royal Oman Stallions vs Majees Titans",
-      "category": "Cricket",
-      "tournament": "Oman D20 2026",
-      "team_1": "Royal Oman Stallions",
-      "team_2": "Majees Titans",
-      "match_name": "Match 29",
-      "event_name": "Oman D20 2026",
-      "startTime": "",
-      "image": "https://www.fancode.com/skillup-uploads/cms-media/4251091_53163_ROS_MAT_fc-web.jpg",
-      "watch_url": "https://www.fancode.com/royal-oman-stallions-vs-majees-titans/tour/oman-d20-2026-20043121/matches/royal-oman-stallions-vs-majees-titans-4251113/live-match-info",
-      "access": "PAID",
-      "language": "ENGLISH",
-      "streams": {
-        "primary": "https://in-mc-vod.fancode.com/mumbai/4251113_english_hls_8d3ab7325151841_1ta-di_h264/index.m3u8",
         "fancode_cdn": "",
         "fancode_bd_cdn": "",
         "fancode_np_cdn": "",
