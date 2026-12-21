@@ -1,10 +1,10 @@
 {
   "name": "Fancode Live Matches Data in Json",
-  "last update time": "12:40:39 PM 21-12-2026",
-  "updatedAt": "2026-12-21T07:10:39.107Z",
+  "last update time": "12:50:41 PM 21-12-2026",
+  "updatedAt": "2026-12-21T07:20:41.153Z",
   "source": "https://www.fancode.com/live-now/all-sports",
   "stream_status": "unavailable",
-  "live_matches": 4,
+  "live_matches": 5,
   "linked_matches": 0,
   "matches": [
     {
@@ -107,6 +107,35 @@
       "startTime": "",
       "image": "https://www.fancode.com/skillup-uploads/cms-media/Thailand-T20I-Invitational-web.png",
       "watch_url": "https://www.fancode.com/thailand-vs-philippines/tour/thailand-t20i-invitational-2026-20106615/matches/thailand-vs-philippines-4251684/live-match-info",
+      "access": "PAID",
+      "language": "",
+      "streams": {
+        "primary": "",
+        "fancode_cdn": "",
+        "fancode_bd_cdn": "",
+        "fancode_np_cdn": "",
+        "fancode_lk_cdn": "",
+        "backup": {}
+      },
+      "auto_streams": {},
+      "headers": {
+        "User-Agent": "ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1",
+        "Referer": "https://fancode.com/"
+      }
+    },
+    {
+      "match_id": "4251657",
+      "status": "LIVE",
+      "title": "Roorkee Striker vs Har Ki Pauri Knight",
+      "category": "Cricket",
+      "tournament": "Haridwar T20 League 2026",
+      "team_1": "Roorkee Striker",
+      "team_2": "Har Ki Pauri Knight",
+      "match_name": "Match 14",
+      "event_name": "Haridwar T20 League 2026",
+      "startTime": "",
+      "image": "https://www.fancode.com/skillup-uploads/cms-media/4251657_53191_ROS_HKP_FC-Web.png",
+      "watch_url": "https://www.fancode.com/roorkee-striker-vs-har-ki-pauri-knight/tour/haridwar-t20-league-2026-20105460/matches/roorkee-striker-vs-har-ki-pauri-knight-4251657/live-match-info",
       "access": "PAID",
       "language": "",
       "streams": {
