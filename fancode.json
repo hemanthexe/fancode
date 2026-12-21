@@ -1,10 +1,10 @@
 {
   "name": "Fancode Live Matches Data in Json",
-  "last update time": "06:10:39 AM 21-12-2026",
-  "updatedAt": "2026-12-21T00:40:39.382Z",
+  "last update time": "06:20:39 AM 21-12-2026",
+  "updatedAt": "2026-12-21T00:50:39.236Z",
   "source": "https://www.fancode.com/live-now/all-sports",
   "stream_status": "unavailable",
-  "live_matches": 3,
+  "live_matches": 2,
   "linked_matches": 0,
   "matches": [
     {
@@ -20,35 +20,6 @@
       "startTime": "",
       "image": "https://www.fancode.com/skillup-uploads/cms-media/Australia-vs-New-Zealand-Test-Series-webl_1797415968505.png",
       "watch_url": "https://www.fancode.com/australia-vs-new-zealand/tour/new-zealand-tour-of-australia-2026-27-20040123/matches/australia-vs-new-zealand-4250960/live-match-info",
-      "access": "PAID",
-      "language": "",
-      "streams": {
-        "primary": "",
-        "fancode_cdn": "",
-        "fancode_bd_cdn": "",
-        "fancode_np_cdn": "",
-        "fancode_lk_cdn": "",
-        "backup": {}
-      },
-      "auto_streams": {},
-      "headers": {
-        "User-Agent": "ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1",
-        "Referer": "https://fancode.com/"
-      }
-    },
-    {
-      "match_id": "4251265",
-      "status": "LIVE",
-      "title": "West Indies Women vs Pakistan Women",
-      "category": "Cricket",
-      "tournament": "Pakistan Women tour of West Indies, 2026",
-      "team_1": "West Indies Women",
-      "team_2": "Pakistan Women",
-      "match_name": "3rd ODI",
-      "event_name": "Pakistan Women tour of West Indies, 2026",
-      "startTime": "",
-      "image": "https://www.fancode.com/skillup-uploads/cms-media/WI-vs-PAK_odi_fc-web.png",
-      "watch_url": "https://www.fancode.com/west-indies-women-vs-pakistan-women/tour/pakistan-women-tour-of-west-indies-2026-20063526/matches/west-indies-women-vs-pakistan-women-4251265/live-match-info",
       "access": "PAID",
       "language": "",
       "streams": {
