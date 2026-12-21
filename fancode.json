@@ -1,10 +1,10 @@
 {
   "name": "Fancode Live Matches Data in Json",
-  "last update time": "01:10:39 PM 21-12-2026",
-  "updatedAt": "2026-12-21T07:40:39.194Z",
+  "last update time": "01:20:39 PM 21-12-2026",
+  "updatedAt": "2026-12-21T07:50:39.713Z",
   "source": "https://www.fancode.com/live-now/all-sports",
   "stream_status": "unavailable",
-  "live_matches": 5,
+  "live_matches": 6,
   "linked_matches": 0,
   "matches": [
     {
@@ -136,6 +136,35 @@
       "startTime": "",
       "image": "https://www.fancode.com/skillup-uploads/cms-media/4251657_53191_ROS_HKP_FC-Web.png",
       "watch_url": "https://www.fancode.com/roorkee-striker-vs-har-ki-pauri-knight/tour/haridwar-t20-league-2026-20105460/matches/roorkee-striker-vs-har-ki-pauri-knight-4251657/live-match-info",
+      "access": "PAID",
+      "language": "",
+      "streams": {
+        "primary": "",
+        "fancode_cdn": "",
+        "fancode_bd_cdn": "",
+        "fancode_np_cdn": "",
+        "fancode_lk_cdn": "",
+        "backup": {}
+      },
+      "auto_streams": {},
+      "headers": {
+        "User-Agent": "ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1",
+        "Referer": "https://fancode.com/"
+      }
+    },
+    {
+      "match_id": "4249879",
+      "status": "LIVE",
+      "title": "Macarthur vs Central Coast Mariners",
+      "category": "Football",
+      "tournament": "A-League 2026-27",
+      "team_1": "Macarthur",
+      "team_2": "Central Coast Mariners",
+      "match_name": "Match 46",
+      "event_name": "A-League 2026-27",
+      "startTime": "",
+      "image": "https://www.fancode.com/skillup-uploads/cms-media/4249879_53101_MAC_CCM_fc-Web_1792223292650.jpg",
+      "watch_url": "https://www.fancode.com/macarthur-vs-central-coast-mariners/tour/a-league-2026-27-19903093/matches/macarthur-vs-central-coast-mariners-4249879/live-match-info",
       "access": "PAID",
       "language": "",
       "streams": {
