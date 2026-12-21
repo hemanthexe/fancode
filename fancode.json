@@ -1,10 +1,10 @@
 {
   "name": "Fancode Live Matches Data in Json",
-  "last update time": "02:20:39 PM 21-12-2026",
-  "updatedAt": "2026-12-21T08:50:39.888Z",
+  "last update time": "02:30:39 PM 21-12-2026",
+  "updatedAt": "2026-12-21T09:00:39.859Z",
   "source": "https://www.fancode.com/live-now/all-sports",
   "stream_status": "unavailable",
-  "live_matches": 6,
+  "live_matches": 5,
   "linked_matches": 0,
   "matches": [
     {
@@ -49,35 +49,6 @@
       "startTime": "",
       "image": "https://www.fancode.com/skillup-uploads/cms-media/4251200_53172_CAN_UGA_FC-Web.png",
       "watch_url": "https://www.fancode.com/canada-vs-uganda/tour/icc-cricket-world-cup-qualifiers-playoff-2026-20056915/matches/canada-vs-uganda-4251200/live-match-info",
-      "access": "PAID",
-      "language": "",
-      "streams": {
-        "primary": "",
-        "fancode_cdn": "",
-        "fancode_bd_cdn": "",
-        "fancode_np_cdn": "",
-        "fancode_lk_cdn": "",
-        "backup": {}
-      },
-      "auto_streams": {},
-      "headers": {
-        "User-Agent": "ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1",
-        "Referer": "https://fancode.com/"
-      }
-    },
-    {
-      "match_id": "4251201",
-      "status": "LIVE",
-      "title": "Nepal vs Kuwait",
-      "category": "Cricket",
-      "tournament": "ICC Cricket World Cup Qualifiers Playoff, 2026",
-      "team_1": "Nepal",
-      "team_2": "Kuwait",
-      "match_name": "Match 27",
-      "event_name": "ICC Cricket World Cup Qualifiers Playoff, 2026",
-      "startTime": "",
-      "image": "https://www.fancode.com/skillup-uploads/cms-media/4251201_53172_NEP_KUW_FC-Web.png",
-      "watch_url": "https://www.fancode.com/nepal-vs-kuwait/tour/icc-cricket-world-cup-qualifiers-playoff-2026-20056915/matches/nepal-vs-kuwait-4251201/live-match-info",
       "access": "PAID",
       "language": "",
       "streams": {
