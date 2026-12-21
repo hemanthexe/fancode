@@ -1,10 +1,10 @@
 {
   "name": "Fancode Live Matches Data in Json",
-  "last update time": "02:50:41 PM 21-12-2026",
-  "updatedAt": "2026-12-21T09:20:41.265Z",
+  "last update time": "03:00:39 PM 21-12-2026",
+  "updatedAt": "2026-12-21T09:30:39.795Z",
   "source": "https://www.fancode.com/live-now/all-sports",
   "stream_status": "unavailable",
-  "live_matches": 5,
+  "live_matches": 4,
   "linked_matches": 0,
   "matches": [
     {
@@ -20,35 +20,6 @@
       "startTime": "",
       "image": "https://www.fancode.com/skillup-uploads/cms-media/4251274_53175_STA_HEA_fc-web_1797426126285.jpg",
       "watch_url": "https://www.fancode.com/melbourne-stars-vs-brisbane-heat/tour/big-bash-league-2026-27-20064295/matches/melbourne-stars-vs-brisbane-heat-4251274/live-match-info",
-      "access": "PAID",
-      "language": "",
-      "streams": {
-        "primary": "",
-        "fancode_cdn": "",
-        "fancode_bd_cdn": "",
-        "fancode_np_cdn": "",
-        "fancode_lk_cdn": "",
-        "backup": {}
-      },
-      "auto_streams": {},
-      "headers": {
-        "User-Agent": "ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1",
-        "Referer": "https://fancode.com/"
-      }
-    },
-    {
-      "match_id": "4251200",
-      "status": "LIVE",
-      "title": "Canada vs Uganda",
-      "category": "Cricket",
-      "tournament": "ICC Cricket World Cup Qualifiers Playoff, 2026",
-      "team_1": "Canada",
-      "team_2": "Uganda",
-      "match_name": "Match 28",
-      "event_name": "ICC Cricket World Cup Qualifiers Playoff, 2026",
-      "startTime": "",
-      "image": "https://www.fancode.com/skillup-uploads/cms-media/4251200_53172_CAN_UGA_FC-Web.png",
-      "watch_url": "https://www.fancode.com/canada-vs-uganda/tour/icc-cricket-world-cup-qualifiers-playoff-2026-20056915/matches/canada-vs-uganda-4251200/live-match-info",
       "access": "PAID",
       "language": "",
       "streams": {
