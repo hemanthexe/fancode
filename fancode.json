@@ -1,40 +1,10 @@
 {
   "name": "Fancode Live Matches Data in Json",
-  "last update time": "12:50:39 AM 22-12-2026",
-  "updatedAt": "2026-12-21T19:20:39.081Z",
+  "last update time": "01:00:39 AM 22-12-2026",
+  "updatedAt": "2026-12-21T19:30:39.249Z",
   "source": "https://www.fancode.com/live-now/all-sports",
   "stream_status": "unavailable",
-  "live_matches": 1,
+  "live_matches": 0,
   "linked_matches": 0,
-  "matches": [
-    {
-      "match_id": "4251003",
-      "status": "LIVE",
-      "title": "Al-Ittihad vs Al-Shabab FC",
-      "category": "Football",
-      "tournament": "Roshn Saudi League 2026-2027",
-      "team_1": "Al-Ittihad",
-      "team_2": "Al-Shabab FC",
-      "match_name": "Match 102",
-      "event_name": "Roshn Saudi League 2026-2027",
-      "startTime": "",
-      "image": "https://www.fancode.com/skillup-uploads/cms-media/4251003_53025_ITT_ASF_FC-Web_1795077036142.png",
-      "watch_url": "https://www.fancode.com/al-ittihad-vs-al-shabab-fc/tour/roshn-saudi-league-2026-2027-19802831/matches/al-ittihad-vs-al-shabab-fc-4251003/live-match-info",
-      "access": "PAID",
-      "language": "",
-      "streams": {
-        "primary": "",
-        "fancode_cdn": "",
-        "fancode_bd_cdn": "",
-        "fancode_np_cdn": "",
-        "fancode_lk_cdn": "",
-        "backup": {}
-      },
-      "auto_streams": {},
-      "headers": {
-        "User-Agent": "ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1",
-        "Referer": "https://fancode.com/"
-      }
-    }
-  ]
+  "matches": []
 }
