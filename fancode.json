@@ -1,10 +1,10 @@
 {
   "name": "Fancode Live Matches Data in Json",
-  "last update time": "04:40:39 PM 22-12-2026",
-  "updatedAt": "2026-12-22T11:10:39.142Z",
+  "last update time": "04:50:40 PM 22-12-2026",
+  "updatedAt": "2026-12-22T11:20:40.285Z",
   "source": "https://www.fancode.com/live-now/all-sports",
   "stream_status": "unavailable",
-  "live_matches": 4,
+  "live_matches": 5,
   "linked_matches": 0,
   "matches": [
     {
@@ -78,6 +78,35 @@
       "startTime": "",
       "image": "https://www.fancode.com/skillup-uploads/cms-media/4251091_53163_ROS_MAT_fc-web.jpg",
       "watch_url": "https://www.fancode.com/majees-titans-vs-royal-oman-stallions/tour/oman-d20-2026-20043121/matches/majees-titans-vs-royal-oman-stallions-4251115/live-match-info",
+      "access": "PAID",
+      "language": "",
+      "streams": {
+        "primary": "",
+        "fancode_cdn": "",
+        "fancode_bd_cdn": "",
+        "fancode_np_cdn": "",
+        "fancode_lk_cdn": "",
+        "backup": {}
+      },
+      "auto_streams": {},
+      "headers": {
+        "User-Agent": "ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1",
+        "Referer": "https://fancode.com/"
+      }
+    },
+    {
+      "match_id": "4251660",
+      "status": "LIVE",
+      "title": "Roorkee Striker vs Bhagwanpur Heroes",
+      "category": "Cricket",
+      "tournament": "Haridwar T20 League 2026",
+      "team_1": "Roorkee Striker",
+      "team_2": "Bhagwanpur Heroes",
+      "match_name": "Match 17",
+      "event_name": "Haridwar T20 League 2026",
+      "startTime": "",
+      "image": "https://www.fancode.com/skillup-uploads/cms-media/4251651_53191_ROS_BHW_FC-Web.png",
+      "watch_url": "https://www.fancode.com/roorkee-striker-vs-bhagwanpur-heroes/tour/haridwar-t20-league-2026-20105460/matches/roorkee-striker-vs-bhagwanpur-heroes-4251660/live-match-info",
       "access": "PAID",
       "language": "",
       "streams": {
