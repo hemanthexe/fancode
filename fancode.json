@@ -1,10 +1,10 @@
 {
   "name": "Fancode Live Matches Data in Json",
-  "last update time": "06:00:39 PM 22-12-2026",
-  "updatedAt": "2026-12-22T12:30:39.118Z",
+  "last update time": "06:10:38 PM 22-12-2026",
+  "updatedAt": "2026-12-22T12:40:38.968Z",
   "source": "https://www.fancode.com/live-now/all-sports",
   "stream_status": "unavailable",
-  "live_matches": 3,
+  "live_matches": 2,
   "linked_matches": 0,
   "matches": [
     {
@@ -49,35 +49,6 @@
       "startTime": "",
       "image": "https://www.fancode.com/skillup-uploads/cms-media/4251651_53191_ROS_BHW_FC-Web.png",
       "watch_url": "https://www.fancode.com/roorkee-striker-vs-bhagwanpur-heroes/tour/haridwar-t20-league-2026-20105460/matches/roorkee-striker-vs-bhagwanpur-heroes-4251660/live-match-info",
-      "access": "PAID",
-      "language": "",
-      "streams": {
-        "primary": "",
-        "fancode_cdn": "",
-        "fancode_bd_cdn": "",
-        "fancode_np_cdn": "",
-        "fancode_lk_cdn": "",
-        "backup": {}
-      },
-      "auto_streams": {},
-      "headers": {
-        "User-Agent": "ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1",
-        "Referer": "https://fancode.com/"
-      }
-    },
-    {
-      "match_id": "4251366",
-      "status": "LIVE",
-      "title": "Netherlands vs Germany",
-      "category": "Hockey",
-      "tournament": "FIH Pro League Men's Season 8 2026",
-      "team_1": "Netherlands",
-      "team_2": "Germany",
-      "match_name": "Match 17",
-      "event_name": "FIH Pro League Men's Season 8 2026",
-      "startTime": "",
-      "image": "https://www.fancode.com/skillup-uploads/cms-media/FIH_PRO_league_Men_2026_FC-WEB.jpg",
-      "watch_url": "https://www.fancode.com/netherlands-vs-germany/tour/fih-pro-league-mens-season-8-2026-20085005/matches/netherlands-vs-germany-4251366/live-match-info",
       "access": "PAID",
       "language": "",
       "streams": {
