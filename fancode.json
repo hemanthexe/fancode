@@ -1,10 +1,40 @@
 {
   "name": "Fancode Live Matches Data in Json",
-  "last update time": "06:10:39 AM 22-12-2026",
-  "updatedAt": "2026-12-22T00:40:39.191Z",
+  "last update time": "06:20:39 AM 22-12-2026",
+  "updatedAt": "2026-12-22T00:50:39.396Z",
   "source": "https://www.fancode.com/live-now/all-sports",
   "stream_status": "unavailable",
-  "live_matches": 0,
+  "live_matches": 1,
   "linked_matches": 0,
-  "matches": []
+  "matches": [
+    {
+      "match_id": "4250623",
+      "status": "LIVE",
+      "title": "LA vs DET vs Palm Beach Gardens, FL",
+      "category": "Golf",
+      "tournament": "WTGL 2026",
+      "team_1": "LA vs DET",
+      "team_2": "Palm Beach Gardens, FL",
+      "match_name": "LA vs DET",
+      "event_name": "WTGL 2026",
+      "startTime": "",
+      "image": "https://www.fancode.com/skillup-uploads/cms-media/Minin.png",
+      "watch_url": "https://www.fancode.com/la-vs-det/tour/wtgl-2026-20000865/matches/la-vs-det-4250623/live-match-info",
+      "access": "PAID",
+      "language": "",
+      "streams": {
+        "primary": "",
+        "fancode_cdn": "",
+        "fancode_bd_cdn": "",
+        "fancode_np_cdn": "",
+        "fancode_lk_cdn": "",
+        "backup": {}
+      },
+      "auto_streams": {},
+      "headers": {
+        "User-Agent": "ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1",
+        "Referer": "https://fancode.com/"
+      }
+    }
+  ]
 }
