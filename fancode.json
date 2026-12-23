@@ -1,40 +1,10 @@
 {
   "name": "Fancode Live Matches Data in Json",
-  "last update time": "08:40:39 AM 23-12-2026",
-  "updatedAt": "2026-12-23T03:10:39.221Z",
+  "last update time": "08:50:39 AM 23-12-2026",
+  "updatedAt": "2026-12-23T03:20:39.138Z",
   "source": "https://www.fancode.com/live-now/all-sports",
   "stream_status": "unavailable",
-  "live_matches": 1,
+  "live_matches": 0,
   "linked_matches": 0,
-  "matches": [
-    {
-      "match_id": "4250624",
-      "status": "LIVE",
-      "title": "DET vs NY vs Palm Beach Gardens, FL",
-      "category": "Golf",
-      "tournament": "WTGL 2026",
-      "team_1": "DET vs NY",
-      "team_2": "Palm Beach Gardens, FL",
-      "match_name": "DET vs NY",
-      "event_name": "WTGL 2026",
-      "startTime": "",
-      "image": "https://www.fancode.com/skillup-uploads/cms-media/7_web.png",
-      "watch_url": "https://www.fancode.com/det-vs-ny/tour/wtgl-2026-20000865/matches/det-vs-ny-4250624/live-match-info",
-      "access": "PAID",
-      "language": "",
-      "streams": {
-        "primary": "",
-        "fancode_cdn": "",
-        "fancode_bd_cdn": "",
-        "fancode_np_cdn": "",
-        "fancode_lk_cdn": "",
-        "backup": {}
-      },
-      "auto_streams": {},
-      "headers": {
-        "User-Agent": "ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1",
-        "Referer": "https://fancode.com/"
-      }
-    }
-  ]
+  "matches": []
 }
