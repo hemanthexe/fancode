@@ -1,10 +1,10 @@
 {
   "name": "Fancode Live Matches Data in Json",
-  "last update time": "04:50:39 PM 24-12-2026",
-  "updatedAt": "2026-12-24T11:20:39.978Z",
+  "last update time": "05:00:39 PM 24-12-2026",
+  "updatedAt": "2026-12-24T11:30:39.550Z",
   "source": "https://www.fancode.com/live-now/all-sports",
   "stream_status": "unavailable",
-  "live_matches": 1,
+  "live_matches": 2,
   "linked_matches": 0,
   "matches": [
     {
@@ -20,6 +20,35 @@
       "startTime": "",
       "image": "https://www.fancode.com/skillup-uploads/cms-media/4251277_53175_REN_HUR_fc-web_1797426126349.jpg",
       "watch_url": "https://www.fancode.com/melbourne-renegades-vs-hobart-hurricanes/tour/big-bash-league-2026-27-20064295/matches/melbourne-renegades-vs-hobart-hurricanes-4251277/live-match-info",
+      "access": "PAID",
+      "language": "",
+      "streams": {
+        "primary": "",
+        "fancode_cdn": "",
+        "fancode_bd_cdn": "",
+        "fancode_np_cdn": "",
+        "fancode_lk_cdn": "",
+        "backup": {}
+      },
+      "auto_streams": {},
+      "headers": {
+        "User-Agent": "ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1",
+        "Referer": "https://fancode.com/"
+      }
+    },
+    {
+      "match_id": "4251687",
+      "status": "LIVE",
+      "title": "Citizens Bank vs ACME",
+      "category": "Cricket",
+      "tournament": "BCB D3 Trophy T20 2026-27",
+      "team_1": "Citizens Bank",
+      "team_2": "ACME",
+      "match_name": "Match 3",
+      "event_name": "BCB D3 Trophy T20 2026-27",
+      "startTime": "",
+      "image": "https://www.fancode.com/skillup-uploads/cms-media/4251687_53196_ACM_CIB_fc-Web.jpg",
+      "watch_url": "https://www.fancode.com/citizens-bank-vs-acme/tour/bcb-d3-trophy-t20-2026-27-20108682/matches/citizens-bank-vs-acme-4251687/live-match-info",
       "access": "PAID",
       "language": "",
       "streams": {
