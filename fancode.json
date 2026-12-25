@@ -1,40 +1,10 @@
 {
   "name": "Fancode Live Matches Data in Json",
-  "last update time": "09:30:39 PM 25-12-2026",
-  "updatedAt": "2026-12-25T16:00:39.059Z",
+  "last update time": "09:40:39 PM 25-12-2026",
+  "updatedAt": "2026-12-25T16:10:39.196Z",
   "source": "https://www.fancode.com/live-now/all-sports",
   "stream_status": "unavailable",
-  "live_matches": 1,
+  "live_matches": 0,
   "linked_matches": 0,
-  "matches": [
-    {
-      "match_id": "4251688",
-      "status": "LIVE",
-      "title": "Walton vs Blue Star",
-      "category": "Cricket",
-      "tournament": "BCB D3 Trophy T20 2026-27",
-      "team_1": "Walton",
-      "team_2": "Blue Star",
-      "match_name": "Match 4",
-      "event_name": "BCB D3 Trophy T20 2026-27",
-      "startTime": "",
-      "image": "https://www.fancode.com/skillup-uploads/cms-media/4251688_53196_WAL_BLS_fc-Web.jpg",
-      "watch_url": "https://www.fancode.com/walton-vs-blue-star/tour/bcb-d3-trophy-t20-2026-27-20108682/matches/walton-vs-blue-star-4251688/live-match-info",
-      "access": "PAID",
-      "language": "",
-      "streams": {
-        "primary": "",
-        "fancode_cdn": "",
-        "fancode_bd_cdn": "",
-        "fancode_np_cdn": "",
-        "fancode_lk_cdn": "",
-        "backup": {}
-      },
-      "auto_streams": {},
-      "headers": {
-        "User-Agent": "ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1",
-        "Referer": "https://fancode.com/"
-      }
-    }
-  ]
+  "matches": []
 }
