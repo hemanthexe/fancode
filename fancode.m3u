@@ -1,3 +1,5 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="4250961",Australia vs New Zealand
 https://in-mc-vod.fancode.com/mumbai/4250961_english_hls_97d299f1d062275_2ta-di_h264/index.m3u8
+#EXTINF:-1 tvg-id="4251689",Seven Rings vs Citizens Bank
+https://in-mc-vod.fancode.com/mumbai/4251689_english_hls_7fd3c2e96863079_1ta-di_h264/index.m3u8
