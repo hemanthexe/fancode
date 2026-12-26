@@ -1,40 +1,10 @@
 {
   "name": "Fancode Live Matches Data in Json",
-  "last update time": "08:20:38 AM 26-12-2026",
-  "updatedAt": "2026-12-26T02:50:38.994Z",
+  "last update time": "08:30:39 AM 26-12-2026",
+  "updatedAt": "2026-12-26T03:00:39.219Z",
   "source": "https://www.fancode.com/live-now/all-sports",
-  "stream_status": "account",
-  "live_matches": 1,
-  "linked_matches": 1,
-  "matches": [
-    {
-      "match_id": "4250961",
-      "status": "LIVE",
-      "title": "Australia vs New Zealand",
-      "category": "Cricket",
-      "tournament": "New Zealand tour of Australia, 2026-27",
-      "team_1": "Australia",
-      "team_2": "New Zealand",
-      "match_name": "3rd Test",
-      "event_name": "New Zealand tour of Australia, 2026-27",
-      "startTime": "",
-      "image": "https://www.fancode.com/skillup-uploads/cms-media/Australia-vs-New-Zealand-Test-Series-webl_1797415968505.png",
-      "watch_url": "https://www.fancode.com/australia-vs-new-zealand/tour/new-zealand-tour-of-australia-2026-27-20040123/matches/australia-vs-new-zealand-4250961/live-match-info",
-      "access": "PAID",
-      "language": "ENGLISH",
-      "streams": {
-        "primary": "https://in-mc-vod.fancode.com/mumbai/4250961_english_hls_97d299f1d062275_2ta-di_h264/index.m3u8",
-        "fancode_cdn": "",
-        "fancode_bd_cdn": "",
-        "fancode_np_cdn": "",
-        "fancode_lk_cdn": "",
-        "backup": {}
-      },
-      "auto_streams": {},
-      "headers": {
-        "User-Agent": "ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1",
-        "Referer": "https://fancode.com/"
-      }
-    }
-  ]
+  "stream_status": "unavailable",
+  "live_matches": 0,
+  "linked_matches": 0,
+  "matches": []
 }
