@@ -1,12 +1,41 @@
 {
   "name": "Fancode Live Matches Data in Json",
-  "last update time": "12:20:39 PM 26-12-2026",
-  "updatedAt": "2026-12-26T06:50:39.088Z",
+  "last update time": "12:30:41 PM 26-12-2026",
+  "updatedAt": "2026-12-26T07:00:41.050Z",
   "source": "https://www.fancode.com/live-now/all-sports",
   "stream_status": "account",
-  "live_matches": 1,
-  "linked_matches": 1,
+  "live_matches": 2,
+  "linked_matches": 2,
   "matches": [
+    {
+      "match_id": "4251278",
+      "status": "LIVE",
+      "title": "Sydney Sixers vs Brisbane Heat",
+      "category": "Cricket",
+      "tournament": "Big Bash League, 2026-27",
+      "team_1": "Sydney Sixers",
+      "team_2": "Brisbane Heat",
+      "match_name": "Big Bash League, 2026/27",
+      "event_name": "Big Bash League, 2026-27",
+      "startTime": "",
+      "image": "https://www.fancode.com/skillup-uploads/cms-media/4251278_53175_SIX_HEA_fc-web_1797426127796.jpg",
+      "watch_url": "https://www.fancode.com/sydney-sixers-vs-brisbane-heat/tour/big-bash-league-2026-27-20064295/matches/sydney-sixers-vs-brisbane-heat-4251278/live-match-info",
+      "access": "PAID",
+      "language": "ENGLISH",
+      "streams": {
+        "primary": "https://in-mc-vod.fancode.com/mumbai/4251278_english_hls_681266424990356_7ta-di_h264/index.m3u8",
+        "fancode_cdn": "",
+        "fancode_bd_cdn": "",
+        "fancode_np_cdn": "",
+        "fancode_lk_cdn": "",
+        "backup": {}
+      },
+      "auto_streams": {},
+      "headers": {
+        "User-Agent": "ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1",
+        "Referer": "https://fancode.com/"
+      }
+    },
     {
       "match_id": "4251689",
       "status": "LIVE",
