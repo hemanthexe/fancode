@@ -1,41 +1,12 @@
 {
   "name": "Fancode Live Matches Data in Json",
-  "last update time": "09:20:39 PM 26-12-2026",
-  "updatedAt": "2026-12-26T15:50:39.596Z",
+  "last update time": "09:30:39 PM 26-12-2026",
+  "updatedAt": "2026-12-26T16:00:39.428Z",
   "source": "https://www.fancode.com/live-now/all-sports",
   "stream_status": "account",
-  "live_matches": 4,
-  "linked_matches": 4,
+  "live_matches": 3,
+  "linked_matches": 3,
   "matches": [
-    {
-      "match_id": "4251129",
-      "status": "LIVE",
-      "title": "South Africa vs England",
-      "category": "Cricket",
-      "tournament": "England tour of South Africa, 2026-27",
-      "team_1": "South Africa",
-      "team_2": "England",
-      "match_name": "2nd Test",
-      "event_name": "England tour of South Africa, 2026-27",
-      "startTime": "",
-      "image": "https://www.fancode.com/skillup-uploads/cms-media/South-Africa-vs-England-Test-Series-web.png",
-      "watch_url": "https://www.fancode.com/south-africa-vs-england/tour/england-tour-of-south-africa-2026-27-20046938/matches/south-africa-vs-england-4251129/live-match-info",
-      "access": "PAID",
-      "language": "ENGLISH",
-      "streams": {
-        "primary": "https://in-mc-vod.fancode.com/mumbai/4251129_english_hls_cef01bc3172189_1ta-di_h264/index.m3u8",
-        "fancode_cdn": "",
-        "fancode_bd_cdn": "",
-        "fancode_np_cdn": "",
-        "fancode_lk_cdn": "",
-        "backup": {}
-      },
-      "auto_streams": {},
-      "headers": {
-        "User-Agent": "ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1",
-        "Referer": "https://fancode.com/"
-      }
-    },
     {
       "match_id": "4251690",
       "status": "LIVE",
