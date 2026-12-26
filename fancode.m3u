@@ -1,9 +1,5 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="4251278",Sydney Sixers vs Brisbane Heat
-https://in-mc-vod.fancode.com/mumbai/4251278_english_hls_681266424990356_7ta-di_h264/index.m3u8
 #EXTINF:-1 tvg-id="4251129",South Africa vs England
 https://in-mc-vod.fancode.com/mumbai/4251129_english_hls_cef01bc3172189_1ta-di_h264/index.m3u8
 #EXTINF:-1 tvg-id="4251279",Perth Scorchers vs Melbourne Stars
 https://in-mc-vod.fancode.com/mumbai/4251279_english_hls_ff4e677bf359904_7ta-di_h264/index.m3u8
-#EXTINF:-1 tvg-id="4249880",Western Sydney Wanderers vs Newcastle Jets
-https://in-mc-vod.fancode.com/mumbai/4249880_english_hls_1e1bf61aa051731_1ta-di_h264/index.m3u8
