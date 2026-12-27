@@ -1,10 +1,10 @@
 {
   "name": "Fancode Live Matches Data in Json",
-  "last update time": "02:10:40 PM 27-12-2026",
-  "updatedAt": "2026-12-27T08:40:40.320Z",
+  "last update time": "02:20:39 PM 27-12-2026",
+  "updatedAt": "2026-12-27T08:50:39.937Z",
   "source": "https://www.fancode.com/live-now/all-sports",
   "stream_status": "unavailable",
-  "live_matches": 3,
+  "live_matches": 4,
   "linked_matches": 0,
   "matches": [
     {
@@ -78,6 +78,35 @@
       "startTime": "",
       "image": "https://www.fancode.com/skillup-uploads/cms-media/4249881_53101_MLC_AFC_fc-Web_1792223292254.jpg",
       "watch_url": "https://www.fancode.com/melbourne-city-vs-auckland/tour/a-league-2026-27-19903093/matches/melbourne-city-vs-auckland-4249881/live-match-info",
+      "access": "PAID",
+      "language": "",
+      "streams": {
+        "primary": "",
+        "fancode_cdn": "",
+        "fancode_bd_cdn": "",
+        "fancode_np_cdn": "",
+        "fancode_lk_cdn": "",
+        "backup": {}
+      },
+      "auto_streams": {},
+      "headers": {
+        "User-Agent": "ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1",
+        "Referer": "https://fancode.com/"
+      }
+    },
+    {
+      "match_id": "4249882",
+      "status": "LIVE",
+      "title": "Adelaide United vs Central Coast Mariners",
+      "category": "Football",
+      "tournament": "A-League 2026-27",
+      "team_1": "Adelaide United",
+      "team_2": "Central Coast Mariners",
+      "match_name": "Match 49",
+      "event_name": "A-League 2026-27",
+      "startTime": "",
+      "image": "https://www.fancode.com/skillup-uploads/cms-media/4249882_53101_ADL_CCM_fc-Web_1792223294390.jpg",
+      "watch_url": "https://www.fancode.com/adelaide-united-vs-central-coast-mariners/tour/a-league-2026-27-19903093/matches/adelaide-united-vs-central-coast-mariners-4249882/live-match-info",
       "access": "PAID",
       "language": "",
       "streams": {
