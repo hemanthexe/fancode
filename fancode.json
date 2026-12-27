@@ -1,10 +1,10 @@
 {
   "name": "Fancode Live Matches Data in Json",
-  "last update time": "01:10:39 AM 28-12-2026",
-  "updatedAt": "2026-12-27T19:40:39.241Z",
+  "last update time": "01:20:39 AM 28-12-2026",
+  "updatedAt": "2026-12-27T19:50:39.324Z",
   "source": "https://www.fancode.com/live-now/all-sports",
   "stream_status": "unavailable",
-  "live_matches": 1,
+  "live_matches": 2,
   "linked_matches": 0,
   "matches": [
     {
@@ -20,6 +20,35 @@
       "startTime": "",
       "image": "https://www.fancode.com/skillup-uploads/cms-media/4251246_53173_TGL_LOC_FC-Web.png",
       "watch_url": "https://www.fancode.com/bos-vs-det/tour/tgl-season-3-20059084/matches/bos-vs-det-4251246/live-match-info",
+      "access": "NONE",
+      "language": "",
+      "streams": {
+        "primary": "",
+        "fancode_cdn": "",
+        "fancode_bd_cdn": "",
+        "fancode_np_cdn": "",
+        "fancode_lk_cdn": "",
+        "backup": {}
+      },
+      "auto_streams": {},
+      "headers": {
+        "User-Agent": "ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1",
+        "Referer": "https://fancode.com/"
+      }
+    },
+    {
+      "match_id": "4251247",
+      "status": "LIVE",
+      "title": "JUP vs LA vs SoFi Center, Florida",
+      "category": "Golf",
+      "tournament": "TGL Season 3",
+      "team_1": "JUP vs LA",
+      "team_2": "SoFi Center, Florida",
+      "match_name": "JUP vs LA",
+      "event_name": "TGL Season 3",
+      "startTime": "",
+      "image": "https://www.fancode.com/skillup-uploads/cms-media/4251247_53173_TGL_LOC_FC-Web.png",
+      "watch_url": "https://www.fancode.com/jup-vs-la/tour/tgl-season-3-20059084/matches/jup-vs-la-4251247/live-match-info",
       "access": "NONE",
       "language": "",
       "streams": {
