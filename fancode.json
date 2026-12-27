@@ -1,11 +1,11 @@
 {
   "name": "Fancode Live Matches Data in Json",
-  "last update time": "04:20:39 AM 28-12-2026",
-  "updatedAt": "2026-12-27T22:50:39.596Z",
+  "last update time": "04:30:42 AM 28-12-2026",
+  "updatedAt": "2026-12-27T23:00:42.492Z",
   "source": "https://www.fancode.com/live-now/all-sports",
-  "stream_status": "unavailable",
+  "stream_status": "account",
   "live_matches": 1,
-  "linked_matches": 0,
+  "linked_matches": 1,
   "matches": [
     {
       "match_id": "4250961",
@@ -21,9 +21,9 @@
       "image": "https://www.fancode.com/skillup-uploads/cms-media/Australia-vs-New-Zealand-Test-Series-webl_1797415968505.png",
       "watch_url": "https://www.fancode.com/australia-vs-new-zealand/tour/new-zealand-tour-of-australia-2026-27-20040123/matches/australia-vs-new-zealand-4250961/live-match-info",
       "access": "PAID",
-      "language": "",
+      "language": "ENGLISH",
       "streams": {
-        "primary": "",
+        "primary": "https://in-mc-vod.fancode.com/mumbai/4250961_english_hls_97d299f1d025446_2ta-di_h264/index.m3u8",
         "fancode_cdn": "",
         "fancode_bd_cdn": "",
         "fancode_np_cdn": "",
