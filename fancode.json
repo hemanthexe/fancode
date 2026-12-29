@@ -1,10 +1,10 @@
 {
   "name": "Fancode Live Matches Data in Json",
-  "last update time": "11:40:39 AM 29-12-2026",
-  "updatedAt": "2026-12-29T06:10:39.546Z",
+  "last update time": "11:50:39 AM 29-12-2026",
+  "updatedAt": "2026-12-29T06:20:39.124Z",
   "source": "https://www.fancode.com/live-now/all-sports",
   "stream_status": "account",
-  "live_matches": 1,
+  "live_matches": 2,
   "linked_matches": 1,
   "matches": [
     {
@@ -24,6 +24,35 @@
       "language": "ENGLISH",
       "streams": {
         "primary": "https://in-mc-vod.fancode.com/mumbai/4250961_english_hls_97d299f1d012307_2ta-di_h264/index.m3u8",
+        "fancode_cdn": "",
+        "fancode_bd_cdn": "",
+        "fancode_np_cdn": "",
+        "fancode_lk_cdn": "",
+        "backup": {}
+      },
+      "auto_streams": {},
+      "headers": {
+        "User-Agent": "ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1",
+        "Referer": "https://fancode.com/"
+      }
+    },
+    {
+      "match_id": "4251693",
+      "status": "LIVE",
+      "title": "Blue Star vs Citizens Bank",
+      "category": "Cricket",
+      "tournament": "BCB D3 Trophy T20 2026-27",
+      "team_1": "Blue Star",
+      "team_2": "Citizens Bank",
+      "match_name": "Match 9",
+      "event_name": "BCB D3 Trophy T20 2026-27",
+      "startTime": "",
+      "image": "https://www.fancode.com/skillup-uploads/cms-media/4251693_53196_CIB_BLS_fc-Web.jpg",
+      "watch_url": "https://www.fancode.com/blue-star-vs-citizens-bank/tour/bcb-d3-trophy-t20-2026-27-20108682/matches/blue-star-vs-citizens-bank-4251693/live-match-info",
+      "access": "PAID",
+      "language": "",
+      "streams": {
+        "primary": "",
         "fancode_cdn": "",
         "fancode_bd_cdn": "",
         "fancode_np_cdn": "",
