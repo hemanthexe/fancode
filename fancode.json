@@ -1,10 +1,40 @@
 {
   "name": "Fancode Live Matches Data in Json",
-  "last update time": "11:10:39 PM 29-12-2026",
-  "updatedAt": "2026-12-29T17:40:39.179Z",
+  "last update time": "11:20:39 PM 29-12-2026",
+  "updatedAt": "2026-12-29T17:50:39.696Z",
   "source": "https://www.fancode.com/live-now/all-sports",
-  "stream_status": "unavailable",
-  "live_matches": 0,
-  "linked_matches": 0,
-  "matches": []
+  "stream_status": "account",
+  "live_matches": 1,
+  "linked_matches": 1,
+  "matches": [
+    {
+      "match_id": "4250033",
+      "status": "LIVE",
+      "title": "Wrexham A.F.C. vs Blackburn Rovers F.C.",
+      "category": "Football",
+      "tournament": "EFL Championship 2026-27",
+      "team_1": "Wrexham A.F.C.",
+      "team_2": "Blackburn Rovers F.C.",
+      "match_name": "Match 71",
+      "event_name": "EFL Championship 2026-27",
+      "startTime": "",
+      "image": "https://www.fancode.com/skillup-uploads/cms-media/4250033_52993_WRX_BLK_fc-web.jpg",
+      "watch_url": "https://www.fancode.com/wrexham-a-f-c-vs-blackburn-rovers-f-c/tour/efl-championship-2026-27-19769090/matches/wrexham-a-f-c-vs-blackburn-rovers-f-c-4250033/live-match-info",
+      "access": "PAID",
+      "language": "",
+      "streams": {
+        "primary": "https://in-mc-vod.fancode.com/mumbai/4250033_english_hls_c3790a1cf735830_1ta-di_h264/index.m3u8",
+        "fancode_cdn": "",
+        "fancode_bd_cdn": "",
+        "fancode_np_cdn": "",
+        "fancode_lk_cdn": "",
+        "backup": {}
+      },
+      "auto_streams": {},
+      "headers": {
+        "User-Agent": "ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1",
+        "Referer": "https://fancode.com/"
+      }
+    }
+  ]
 }
