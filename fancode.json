@@ -1,40 +1,10 @@
 {
   "name": "Fancode Live Matches Data in Json",
-  "last update time": "03:50:39 AM 30-12-2026",
-  "updatedAt": "2026-12-29T22:20:39.480Z",
+  "last update time": "04:00:39 AM 30-12-2026",
+  "updatedAt": "2026-12-29T22:30:39.116Z",
   "source": "https://www.fancode.com/live-now/all-sports",
-  "stream_status": "account",
-  "live_matches": 1,
-  "linked_matches": 1,
-  "matches": [
-    {
-      "match_id": "4250034",
-      "status": "LIVE",
-      "title": "Southampton F.C. vs West Ham United",
-      "category": "Football",
-      "tournament": "EFL Championship 2026-27",
-      "team_1": "Southampton F.C.",
-      "team_2": "West Ham United",
-      "match_name": "Match 72",
-      "event_name": "EFL Championship 2026-27",
-      "startTime": "",
-      "image": "https://www.fancode.com/skillup-uploads/cms-media/4250034_52993_SOU_WHU_fc-web.jpg",
-      "watch_url": "https://www.fancode.com/southampton-f-c-vs-west-ham-united/tour/efl-championship-2026-27-19769090/matches/southampton-f-c-vs-west-ham-united-4250034/live-match-info",
-      "access": "PAID",
-      "language": "",
-      "streams": {
-        "primary": "https://in-mc-vod.fancode.com/mumbai/4250034_english_hls_b2f8fdeaca98600_1ta-di_h264/index.m3u8",
-        "fancode_cdn": "",
-        "fancode_bd_cdn": "",
-        "fancode_np_cdn": "",
-        "fancode_lk_cdn": "",
-        "backup": {}
-      },
-      "auto_streams": {},
-      "headers": {
-        "User-Agent": "ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1",
-        "Referer": "https://fancode.com/"
-      }
-    }
-  ]
+  "stream_status": "unavailable",
+  "live_matches": 0,
+  "linked_matches": 0,
+  "matches": []
 }
