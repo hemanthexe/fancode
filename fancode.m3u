@@ -1,3 +1,5 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="4251283",Perth Scorchers vs Sydney Thunder
 https://in-mc-vod.fancode.com/mumbai/4251283_english_hls_e45430372743001_7ta-di_h264/index.m3u8
+#EXTINF:-1 tvg-id="4249885",Brisbane Roar vs Perth Glory
+https://in-mc-vod.fancode.com/mumbai/4249885_english_hls_7f3a3d710674776_1ta-di_h264/index.m3u8
