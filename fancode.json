@@ -1,10 +1,10 @@
 {
   "name": "Fancode Live Matches Data in Json",
-  "last update time": "04:30:39 PM 30-12-2026",
-  "updatedAt": "2026-12-30T11:00:39.510Z",
+  "last update time": "04:40:39 PM 30-12-2026",
+  "updatedAt": "2026-12-30T11:10:39.714Z",
   "source": "https://www.fancode.com/live-now/all-sports",
-  "stream_status": "close_failed",
-  "live_matches": 2,
+  "stream_status": "account",
+  "live_matches": 1,
   "linked_matches": 1,
   "matches": [
     {
@@ -24,35 +24,6 @@
       "language": "",
       "streams": {
         "primary": "https://in-mc-vod.fancode.com/mumbai/4251283_english_hls_e45430372743001_7ta-di_h264/index.m3u8",
-        "fancode_cdn": "",
-        "fancode_bd_cdn": "",
-        "fancode_np_cdn": "",
-        "fancode_lk_cdn": "",
-        "backup": {}
-      },
-      "auto_streams": {},
-      "headers": {
-        "User-Agent": "ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1",
-        "Referer": "https://fancode.com/"
-      }
-    },
-    {
-      "match_id": "4249885",
-      "status": "LIVE",
-      "title": "Brisbane Roar vs Perth Glory",
-      "category": "Football",
-      "tournament": "A-League 2026-27",
-      "team_1": "Brisbane Roar",
-      "team_2": "Perth Glory",
-      "match_name": "Match 52",
-      "event_name": "A-League 2026-27",
-      "startTime": "",
-      "image": "https://www.fancode.com/skillup-uploads/cms-media/4249885_53101_BRB_PG_fc-Web_1792223292512.jpg",
-      "watch_url": "https://www.fancode.com/brisbane-roar-vs-perth-glory/tour/a-league-2026-27-19903093/matches/brisbane-roar-vs-perth-glory-4249885/live-match-info",
-      "access": "PAID",
-      "language": "",
-      "streams": {
-        "primary": "",
         "fancode_cdn": "",
         "fancode_bd_cdn": "",
         "fancode_np_cdn": "",
