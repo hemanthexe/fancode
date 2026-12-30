@@ -1,11 +1,11 @@
 {
   "name": "Fancode Live Matches Data in Json",
-  "last update time": "05:30:39 PM 30-12-2026",
-  "updatedAt": "2026-12-30T12:00:39.572Z",
+  "last update time": "05:40:39 PM 30-12-2026",
+  "updatedAt": "2026-12-30T12:10:39.351Z",
   "source": "https://www.fancode.com/live-now/all-sports",
-  "stream_status": "account",
+  "stream_status": "close_failed",
   "live_matches": 2,
-  "linked_matches": 2,
+  "linked_matches": 0,
   "matches": [
     {
       "match_id": "4251283",
@@ -23,7 +23,7 @@
       "access": "PAID",
       "language": "",
       "streams": {
-        "primary": "https://in-mc-vod.fancode.com/mumbai/4251283_english_hls_e45430372743001_7ta-di_h264/index.m3u8",
+        "primary": "",
         "fancode_cdn": "",
         "fancode_bd_cdn": "",
         "fancode_np_cdn": "",
@@ -52,7 +52,7 @@
       "access": "PAID",
       "language": "",
       "streams": {
-        "primary": "https://in-mc-vod.fancode.com/mumbai/4251695_english_hls_5585ad260140950_1ta-di_h264/index.m3u8",
+        "primary": "",
         "fancode_cdn": "",
         "fancode_bd_cdn": "",
         "fancode_np_cdn": "",
