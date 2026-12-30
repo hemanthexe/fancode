@@ -1,40 +1,10 @@
 {
   "name": "Fancode Live Matches Data in Json",
-  "last update time": "09:20:39 PM 30-12-2026",
-  "updatedAt": "2026-12-30T15:50:39.131Z",
+  "last update time": "09:30:39 PM 30-12-2026",
+  "updatedAt": "2026-12-30T16:00:39.122Z",
   "source": "https://www.fancode.com/live-now/all-sports",
   "stream_status": "unavailable",
-  "live_matches": 1,
+  "live_matches": 0,
   "linked_matches": 0,
-  "matches": [
-    {
-      "match_id": "4251695",
-      "status": "LIVE",
-      "title": "Seven Rings vs Walton",
-      "category": "Cricket",
-      "tournament": "BCB D3 Trophy T20 2026-27",
-      "team_1": "Seven Rings",
-      "team_2": "Walton",
-      "match_name": "Match 11",
-      "event_name": "BCB D3 Trophy T20 2026-27",
-      "startTime": "",
-      "image": "https://www.fancode.com/skillup-uploads/cms-media/4251695_53196_SER_WAL_fc-Web.jpg",
-      "watch_url": "https://www.fancode.com/seven-rings-vs-walton/tour/bcb-d3-trophy-t20-2026-27-20108682/matches/seven-rings-vs-walton-4251695/live-match-info",
-      "access": "PAID",
-      "language": "",
-      "streams": {
-        "primary": "",
-        "fancode_cdn": "",
-        "fancode_bd_cdn": "",
-        "fancode_np_cdn": "",
-        "fancode_lk_cdn": "",
-        "backup": {}
-      },
-      "auto_streams": {},
-      "headers": {
-        "User-Agent": "ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1",
-        "Referer": "https://fancode.com/"
-      }
-    }
-  ]
+  "matches": []
 }
