@@ -1,40 +1,10 @@
 {
   "name": "Fancode Live Matches Data in Json",
-  "last update time": "01:00:38 AM 01-01-2027",
-  "updatedAt": "2026-12-31T19:30:38.993Z",
+  "last update time": "01:10:39 AM 01-01-2027",
+  "updatedAt": "2026-12-31T19:40:39.847Z",
   "source": "https://www.fancode.com/live-now/all-sports",
-  "stream_status": "account",
-  "live_matches": 1,
-  "linked_matches": 1,
-  "matches": [
-    {
-      "match_id": "4251006",
-      "status": "LIVE",
-      "title": "Al-Ittihad vs Al-Taawoun FC",
-      "category": "Football",
-      "tournament": "Roshn Saudi League 2026-2027",
-      "team_1": "Al-Ittihad",
-      "team_2": "Al-Taawoun FC",
-      "match_name": "Match 105",
-      "event_name": "Roshn Saudi League 2026-2027",
-      "startTime": "",
-      "image": "https://www.fancode.com/skillup-uploads/cms-media/4251006_53025_ITT_ALTW_FC-Web_1795077037021.png",
-      "watch_url": "https://www.fancode.com/al-ittihad-vs-al-taawoun-fc/tour/roshn-saudi-league-2026-2027-19802831/matches/al-ittihad-vs-al-taawoun-fc-4251006/live-match-info",
-      "access": "PAID",
-      "language": "ENGLISH",
-      "streams": {
-        "primary": "https://in-mc-vod.fancode.com/mumbai/4251006_english_hls_e0cbd2ea1946156_1ta-di_h264/index.m3u8",
-        "fancode_cdn": "",
-        "fancode_bd_cdn": "",
-        "fancode_np_cdn": "",
-        "fancode_lk_cdn": "",
-        "backup": {}
-      },
-      "auto_streams": {},
-      "headers": {
-        "User-Agent": "ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1",
-        "Referer": "https://fancode.com/"
-      }
-    }
-  ]
+  "stream_status": "unavailable",
+  "live_matches": 0,
+  "linked_matches": 0,
+  "matches": []
 }
