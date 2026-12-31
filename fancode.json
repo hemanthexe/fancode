@@ -1,11 +1,11 @@
 {
   "name": "Fancode Live Matches Data in Json",
-  "last update time": "05:40:39 PM 31-12-2026",
-  "updatedAt": "2026-12-31T12:10:39.078Z",
+  "last update time": "05:50:39 PM 31-12-2026",
+  "updatedAt": "2026-12-31T12:20:39.485Z",
   "source": "https://www.fancode.com/live-now/all-sports",
-  "stream_status": "account",
+  "stream_status": "unavailable",
   "live_matches": 1,
-  "linked_matches": 1,
+  "linked_matches": 0,
   "matches": [
     {
       "match_id": "4251697",
@@ -21,9 +21,9 @@
       "image": "https://www.fancode.com/skillup-uploads/cms-media/4251697_53196_ACM_BLS_fc-Web.jpg",
       "watch_url": "https://www.fancode.com/blue-star-vs-acme/tour/bcb-d3-trophy-t20-2026-27-20108682/matches/blue-star-vs-acme-4251697/live-match-info",
       "access": "PAID",
-      "language": "ENGLISH",
+      "language": "",
       "streams": {
-        "primary": "https://in-mc-vod.fancode.com/mumbai/4251697_english_hls_f8641a454185292_1ta-di_h264/index.m3u8",
+        "primary": "",
         "fancode_cdn": "",
         "fancode_bd_cdn": "",
         "fancode_np_cdn": "",
