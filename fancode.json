@@ -1,11 +1,11 @@
 {
   "name": "Fancode Live Matches Data in Json",
-  "last update time": "12:50:39 PM 01-01-2027",
-  "updatedAt": "2027-01-01T07:20:39.212Z",
+  "last update time": "01:00:39 PM 01-01-2027",
+  "updatedAt": "2027-01-01T07:30:39.504Z",
   "source": "https://www.fancode.com/live-now/all-sports",
   "stream_status": "account",
-  "live_matches": 1,
-  "linked_matches": 1,
+  "live_matches": 2,
+  "linked_matches": 2,
   "matches": [
     {
       "match_id": "4251285",
@@ -24,6 +24,35 @@
       "language": "ENGLISH",
       "streams": {
         "primary": "https://in-mc-vod.fancode.com/mumbai/4251285_english_hls_f7bcc6aca390044_7ta-di_h264/index.m3u8",
+        "fancode_cdn": "",
+        "fancode_bd_cdn": "",
+        "fancode_np_cdn": "",
+        "fancode_lk_cdn": "",
+        "backup": {}
+      },
+      "auto_streams": {},
+      "headers": {
+        "User-Agent": "ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1",
+        "Referer": "https://fancode.com/"
+      }
+    },
+    {
+      "match_id": "4251698",
+      "status": "LIVE",
+      "title": "Citizens Bank vs Walton",
+      "category": "Cricket",
+      "tournament": "BCB D3 Trophy T20 2026-27",
+      "team_1": "Citizens Bank",
+      "team_2": "Walton",
+      "match_name": "Match 14",
+      "event_name": "BCB D3 Trophy T20 2026-27",
+      "startTime": "",
+      "image": "https://www.fancode.com/skillup-uploads/cms-media/4251698_53196_CIB_WAL_fc-Web.jpg",
+      "watch_url": "https://www.fancode.com/citizens-bank-vs-walton/tour/bcb-d3-trophy-t20-2026-27-20108682/matches/citizens-bank-vs-walton-4251698/live-match-info",
+      "access": "PAID",
+      "language": "ENGLISH",
+      "streams": {
+        "primary": "https://in-mc-vod.fancode.com/mumbai/4251698_english_hls_23cdd4f5e571809_1ta-di_h264/index.m3u8",
         "fancode_cdn": "",
         "fancode_bd_cdn": "",
         "fancode_np_cdn": "",

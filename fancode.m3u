@@ -1,3 +1,5 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="4251285",Melbourne Renegades vs Sydney Sixers
 https://in-mc-vod.fancode.com/mumbai/4251285_english_hls_f7bcc6aca390044_7ta-di_h264/index.m3u8
+#EXTINF:-1 tvg-id="4251698",Citizens Bank vs Walton
+https://in-mc-vod.fancode.com/mumbai/4251698_english_hls_23cdd4f5e571809_1ta-di_h264/index.m3u8
