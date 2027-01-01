@@ -1,11 +1,11 @@
 {
   "name": "Fancode Live Matches Data in Json",
-  "last update time": "08:20:39 PM 01-01-2027",
-  "updatedAt": "2027-01-01T14:50:39.617Z",
+  "last update time": "08:30:39 PM 01-01-2027",
+  "updatedAt": "2027-01-01T15:00:39.448Z",
   "source": "https://www.fancode.com/live-now/all-sports",
   "stream_status": "account",
-  "live_matches": 5,
-  "linked_matches": 5,
+  "live_matches": 4,
+  "linked_matches": 4,
   "matches": [
     {
       "match_id": "4251699",
@@ -24,35 +24,6 @@
       "language": "ENGLISH",
       "streams": {
         "primary": "https://in-mc-vod.fancode.com/mumbai/4251699_english_hls_f28c40c86c68721_1ta-di_h264/index.m3u8",
-        "fancode_cdn": "",
-        "fancode_bd_cdn": "",
-        "fancode_np_cdn": "",
-        "fancode_lk_cdn": "",
-        "backup": {}
-      },
-      "auto_streams": {},
-      "headers": {
-        "User-Agent": "ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1",
-        "Referer": "https://fancode.com/"
-      }
-    },
-    {
-      "match_id": "4250035",
-      "status": "LIVE",
-      "title": "Millwall F.C. vs Wolverhampton Wanderers F.C.",
-      "category": "Football",
-      "tournament": "EFL Championship 2026-27",
-      "team_1": "Millwall F.C.",
-      "team_2": "Wolverhampton Wanderers F.C.",
-      "match_name": "Match 73",
-      "event_name": "EFL Championship 2026-27",
-      "startTime": "",
-      "image": "https://www.fancode.com/skillup-uploads/cms-media/4250035_52993_MLW_WOL_fc-web.jpg",
-      "watch_url": "https://www.fancode.com/millwall-f-c-vs-wolverhampton-wanderers-f-c/tour/efl-championship-2026-27-19769090/matches/millwall-f-c-vs-wolverhampton-wanderers-f-c-4250035/live-match-info",
-      "access": "PAID",
-      "language": "ENGLISH",
-      "streams": {
-        "primary": "https://in-mc-vod.fancode.com/mumbai/4250035_english_hls_3670996e4549042_1ta-di_h264/index.m3u8",
         "fancode_cdn": "",
         "fancode_bd_cdn": "",
         "fancode_np_cdn": "",

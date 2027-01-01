@@ -1,8 +1,6 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="4251699",Seven Rings vs Blue Star
 https://in-mc-vod.fancode.com/mumbai/4251699_english_hls_f28c40c86c68721_1ta-di_h264/index.m3u8
-#EXTINF:-1 tvg-id="4250035",Millwall F.C. vs Wolverhampton Wanderers F.C.
-https://in-mc-vod.fancode.com/mumbai/4250035_english_hls_3670996e4549042_1ta-di_h264/index.m3u8
 #EXTINF:-1 tvg-id="4251008",Neom SC vs Al-Ahli Saudi FC
 https://in-mc-vod.fancode.com/mumbai/4251008_english_hls_d865afcceb15879_1ta-di_h264/index.m3u8
 #EXTINF:-1 tvg-id="4250036",Wrexham A.F.C. vs Bolton Wanderers
