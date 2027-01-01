@@ -1,3 +1,5 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="4251286",Brisbane Heat vs Hobart Hurricanes
 https://in-mc-vod.fancode.com/mumbai/4251286_english_hls_d4bca2c25175540_7ta-di_h264/index.m3u8
+#EXTINF:-1 tvg-id="4251699",Seven Rings vs Blue Star
+https://in-mc-vod.fancode.com/mumbai/4251699_english_hls_f28c40c86c68721_1ta-di_h264/index.m3u8
