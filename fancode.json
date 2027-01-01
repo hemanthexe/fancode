@@ -1,40 +1,10 @@
 {
   "name": "Fancode Live Matches Data in Json",
-  "last update time": "01:10:40 AM 02-01-2027",
-  "updatedAt": "2027-01-01T19:40:40.308Z",
+  "last update time": "01:20:39 AM 02-01-2027",
+  "updatedAt": "2027-01-01T19:50:39.123Z",
   "source": "https://www.fancode.com/live-now/all-sports",
-  "stream_status": "account",
-  "live_matches": 1,
-  "linked_matches": 1,
-  "matches": [
-    {
-      "match_id": "4250037",
-      "status": "LIVE",
-      "title": "Burnley vs Sheffield United F.C.",
-      "category": "Football",
-      "tournament": "EFL Championship 2026-27",
-      "team_1": "Burnley",
-      "team_2": "Sheffield United F.C.",
-      "match_name": "Match 75",
-      "event_name": "EFL Championship 2026-27",
-      "startTime": "",
-      "image": "https://www.fancode.com/skillup-uploads/cms-media/4250037_52993_BUR_SHF_fc-web.jpg",
-      "watch_url": "https://www.fancode.com/burnley-vs-sheffield-united-f-c/tour/efl-championship-2026-27-19769090/matches/burnley-vs-sheffield-united-f-c-4250037/live-match-info",
-      "access": "PAID",
-      "language": "ENGLISH",
-      "streams": {
-        "primary": "https://in-mc-vod.fancode.com/mumbai/4250037_english_hls_25870b387313744_1ta-di_h264/index.m3u8",
-        "fancode_cdn": "",
-        "fancode_bd_cdn": "",
-        "fancode_np_cdn": "",
-        "fancode_lk_cdn": "",
-        "backup": {}
-      },
-      "auto_streams": {},
-      "headers": {
-        "User-Agent": "ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1",
-        "Referer": "https://fancode.com/"
-      }
-    }
-  ]
+  "stream_status": "unavailable",
+  "live_matches": 0,
+  "linked_matches": 0,
+  "matches": []
 }
