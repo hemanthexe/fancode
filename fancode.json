@@ -1,11 +1,11 @@
 {
   "name": "Fancode Live Matches Data in Json",
-  "last update time": "04:40:39 PM 02-01-2027",
-  "updatedAt": "2027-01-02T11:10:39.011Z",
+  "last update time": "04:50:39 PM 02-01-2027",
+  "updatedAt": "2027-01-02T11:20:39.600Z",
   "source": "https://www.fancode.com/live-now/all-sports",
   "stream_status": "account",
-  "live_matches": 2,
-  "linked_matches": 2,
+  "live_matches": 1,
+  "linked_matches": 1,
   "matches": [
     {
       "match_id": "4251287",
@@ -24,35 +24,6 @@
       "language": "ENGLISH",
       "streams": {
         "primary": "https://in-mc-vod.fancode.com/mumbai/4251287_english_hls_73b96ea4bf30953_7ta-di_h264/index.m3u8",
-        "fancode_cdn": "",
-        "fancode_bd_cdn": "",
-        "fancode_np_cdn": "",
-        "fancode_lk_cdn": "",
-        "backup": {}
-      },
-      "auto_streams": {},
-      "headers": {
-        "User-Agent": "ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1",
-        "Referer": "https://fancode.com/"
-      }
-    },
-    {
-      "match_id": "4249890",
-      "status": "LIVE",
-      "title": "Sydney FC vs Brisbane Roar",
-      "category": "Football",
-      "tournament": "A-League 2026-27",
-      "team_1": "Sydney FC",
-      "team_2": "Brisbane Roar",
-      "match_name": "Match 57",
-      "event_name": "A-League 2026-27",
-      "startTime": "",
-      "image": "https://www.fancode.com/skillup-uploads/cms-media/4249890_53101_SYD_BRB_fc-Web_1792223292716.jpg",
-      "watch_url": "https://www.fancode.com/sydney-fc-vs-brisbane-roar/tour/a-league-2026-27-19903093/matches/sydney-fc-vs-brisbane-roar-4249890/live-match-info",
-      "access": "PAID",
-      "language": "ENGLISH",
-      "streams": {
-        "primary": "https://in-mc-vod.fancode.com/mumbai/4249890_english_hls_dc3b6379366787_1ta-di_h264/index.m3u8",
         "fancode_cdn": "",
         "fancode_bd_cdn": "",
         "fancode_np_cdn": "",
