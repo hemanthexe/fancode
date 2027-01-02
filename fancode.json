@@ -1,10 +1,40 @@
 {
   "name": "Fancode Live Matches Data in Json",
-  "last update time": "06:00:39 PM 02-01-2027",
-  "updatedAt": "2027-01-02T12:30:39.159Z",
+  "last update time": "06:10:39 PM 02-01-2027",
+  "updatedAt": "2027-01-02T12:40:39.972Z",
   "source": "https://www.fancode.com/live-now/all-sports",
-  "stream_status": "unavailable",
-  "live_matches": 0,
-  "linked_matches": 0,
-  "matches": []
+  "stream_status": "account",
+  "live_matches": 1,
+  "linked_matches": 1,
+  "matches": [
+    {
+      "match_id": "4247743",
+      "status": "LIVE",
+      "title": "Rayo Vallecano vs Atletico de Madrid",
+      "category": "Football",
+      "tournament": "LALIGA 2026-27",
+      "team_1": "Rayo Vallecano",
+      "team_2": "Atletico de Madrid",
+      "match_name": "Match 176",
+      "event_name": "LALIGA 2026-27",
+      "startTime": "",
+      "image": "https://www.fancode.com/skillup-uploads/cms-media/4247743_53004_RVL_ATM_FC-Web.png",
+      "watch_url": "https://www.fancode.com/rayo-vallecano-vs-atletico-de-madrid/tour/laliga-2026-27-19782952/matches/rayo-vallecano-vs-atletico-de-madrid-4247743/live-match-info",
+      "access": "PAID",
+      "language": "ENGLISH",
+      "streams": {
+        "primary": "https://in-mc-vod.fancode.com/mumbai/4247743_english_hls_97a91d4b524205_1ta-di_h264/index.m3u8",
+        "fancode_cdn": "",
+        "fancode_bd_cdn": "",
+        "fancode_np_cdn": "",
+        "fancode_lk_cdn": "",
+        "backup": {}
+      },
+      "auto_streams": {},
+      "headers": {
+        "User-Agent": "ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1",
+        "Referer": "https://fancode.com/"
+      }
+    }
+  ]
 }
