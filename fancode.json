@@ -1,41 +1,12 @@
 {
   "name": "Fancode Live Matches Data in Json",
-  "last update time": "10:40:39 PM 02-01-2027",
-  "updatedAt": "2027-01-02T17:10:39.005Z",
+  "last update time": "10:50:39 PM 02-01-2027",
+  "updatedAt": "2027-01-02T17:20:39.089Z",
   "source": "https://www.fancode.com/live-now/all-sports",
   "stream_status": "account",
-  "live_matches": 2,
-  "linked_matches": 2,
+  "live_matches": 1,
+  "linked_matches": 1,
   "matches": [
-    {
-      "match_id": "4247746",
-      "status": "LIVE",
-      "title": "Levante vs Valencia CF",
-      "category": "Football",
-      "tournament": "LALIGA 2026-27",
-      "team_1": "Levante",
-      "team_2": "Valencia CF",
-      "match_name": "Match 179",
-      "event_name": "LALIGA 2026-27",
-      "startTime": "",
-      "image": "https://www.fancode.com/skillup-uploads/cms-media/4247746_53004_LET_VAL_FC-Web.png",
-      "watch_url": "https://www.fancode.com/levante-vs-valencia-cf/tour/laliga-2026-27-19782952/matches/levante-vs-valencia-cf-4247746/live-match-info",
-      "access": "PAID",
-      "language": "ENGLISH",
-      "streams": {
-        "primary": "https://in-mc-vod.fancode.com/mumbai/4247746_english_hls_2f23f0867172312_1ta-di_h264/index.m3u8",
-        "fancode_cdn": "",
-        "fancode_bd_cdn": "",
-        "fancode_np_cdn": "",
-        "fancode_lk_cdn": "",
-        "backup": {}
-      },
-      "auto_streams": {},
-      "headers": {
-        "User-Agent": "ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1",
-        "Referer": "https://fancode.com/"
-      }
-    },
     {
       "match_id": "4247742",
       "status": "LIVE",
