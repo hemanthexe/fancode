@@ -1,3 +1,5 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="4247743",Rayo Vallecano vs Atletico de Madrid
 https://in-mc-vod.fancode.com/mumbai/4247743_english_hls_97a91d4b524205_1ta-di_h264/index.m3u8
+#EXTINF:-1 tvg-id="4247746",Levante vs Valencia CF
+https://in-mc-vod.fancode.com/mumbai/4247746_english_hls_2f23f0867172312_1ta-di_h264/index.m3u8
